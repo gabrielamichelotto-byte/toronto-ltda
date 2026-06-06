@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-import json, re, sqlite3
+import json, re, sqlite3, sys
 from collections import Counter
 
 print('=' * 60)
@@ -191,3 +191,6 @@ if erros:
 else:
     print('TUDO OK — pronto para publicar')
 print('=' * 60)
+
+if erros:
+    sys.exit(1)
