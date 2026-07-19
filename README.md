@@ -42,6 +42,49 @@ abre direto no navegador.
 
 ---
 
+## Camada Power BI
+
+Evolução do projeto para BI corporativo: o mesmo banco SQLite exportado como
+modelo estrela e montado no Power BI Desktop — modelo relacional explícito,
+dimensão calendário dedicada e medidas DAX documentadas.
+
+| | |
+|---|---|
+| **Modelo** | Esquema estrela: 4 dimensões + 5 fatos + dim_calendario (1.096 dias) · 15 relações 1:* |
+| **Medidas DAX** | 31 medidas: receita/margem, time intelligence (YTD · MoM · YoY), metas, inadimplência, funil |
+| **Curva ABC** | Colunas calculadas com Pareto acumulado — 68 produtos (classe A) sustentam 80% da receita |
+| **Relatório** | 3 páginas: Visão Executiva · Comercial & Carteira · Financeiro |
+| **Validação** | Todos os KPIs conferidos contra gabarito SQL calculado direto do banco |
+
+### Visão Executiva
+![Visão Executiva](powerbi/prints/pagina1_visao_executiva.png)
+
+### Comercial & Carteira — Curva ABC e Funil
+![Comercial & Carteira](powerbi/prints/pagina2_comercial_carteira.png)
+
+### Financeiro — Inadimplência
+![Financeiro](powerbi/prints/pagina3_financeiro.png)
+
+**[⬇ Baixar o .pbix](powerbi/Toronto_LTDA.pbix)** · **[📄 Relatório em PDF](powerbi/Toronto_LTDA_Relatorio_BI.pdf)**
+
+```
+powerbi/
+├── exportar_para_powerbi.py   # SQLite → 9 CSVs limpos (UTF-8, ISO dates, en-US decimals)
+├── dados_powerbi/             # Modelo estrela exportado + dim_calendario
+├── MODELO_DE_DADOS.md         # As 15 relações + decisões de modelagem (ambiguidade evitada)
+├── MEDIDAS_DAX.md             # Receituário completo das 31 medidas
+├── COMO_MONTAR_O_PBIX.md      # Passo a passo de montagem (import → relações → relatório)
+├── GABARITO_NUMEROS.md        # Números-verdade p/ auditoria do .pbix + achados de negócio
+├── prints/                    # Prints das 3 páginas do relatório
+├── Toronto_LTDA.pbix          # Arquivo Power BI final
+└── Toronto_LTDA_Relatorio_BI.pdf  # Relatório exportado em PDF
+```
+
+Números-âncora (validados): **Receita R$ 148,5 mi** · **Margem bruta 41,5%** ·
+**Inadimplência 11,6%** · **Conversão do funil 62,6%** · Sazonalidade nov/dez visível na série mensal.
+
+---
+
 ## Estrutura do projeto
 
 ```
@@ -57,7 +100,8 @@ toronto-ltda/
 ├── chartjs.min.js          # Chart.js v4.4.4 (offline)
 ├── index.html              # Dashboard — artefato final para o GitHub Pages
 ├── dashboard.html          # Idem (cópia local)
-└── Toronto_LTDA_Relatorio.xlsx  # Relatório Excel gerado
+├── Toronto_LTDA_Relatorio.xlsx  # Relatório Excel gerado
+└── powerbi/                # Camada Power BI: modelo estrela + DAX + .pbix
 ```
 
 ---
@@ -159,6 +203,7 @@ dim_produtos   ──┘         │
 ## Tecnologias
 
 ![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-DAX_·_Modelo_Estrela-F2C811?logo=powerbi&logoColor=black)
 ![Pandas](https://img.shields.io/badge/Pandas-2.0+-150458?logo=pandas&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/Chart.js-4.4-FF6384?logo=chart.js&logoColor=white)

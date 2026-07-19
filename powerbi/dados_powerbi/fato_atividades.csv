@@ -1,0 +1,1601 @@
+﻿id_atividade,data_atividade,id_vendedor,id_cliente,tipo,resultado
+9001,2025-02-06,5,208,Positivação,Sem pedido
+9002,2026-03-18,6,36,Positivação,Pedido
+9003,2025-05-26,1,27,Visita,Sem pedido
+9004,2026-01-07,6,262,Visita,Pedido
+9005,2025-01-10,5,145,Ligação,Pedido
+9006,2025-11-11,6,170,Ligação,Sem pedido
+9007,2024-09-21,5,248,Ligação,Sem pedido
+9008,2025-07-29,5,243,Visita,Sem pedido
+9009,2025-09-25,5,259,Visita,Sem pedido
+9010,2024-07-07,8,97,Ligação,Sem pedido
+9011,2025-05-09,4,8,Positivação,Sem pedido
+9012,2026-03-14,5,121,Ligação,Pedido
+9013,2026-04-15,8,40,Positivação,Sem pedido
+9014,2024-08-19,3,46,Ligação,Pedido
+9015,2026-04-14,3,95,Visita,Sem pedido
+9016,2025-03-10,1,320,Positivação,Pedido
+9017,2025-09-23,5,172,Ligação,Pedido
+9018,2025-06-27,1,14,Ligação,Sem pedido
+9019,2025-02-01,6,159,Positivação,Pedido
+9020,2024-07-19,5,274,Visita,Pedido
+9021,2025-03-12,6,184,Visita,Sem pedido
+9022,2025-09-10,1,276,Ligação,Reagendado
+9023,2024-12-09,3,364,Positivação,Pedido
+9024,2025-10-05,5,162,Ligação,Pedido
+9025,2025-08-06,1,133,Ligação,Pedido
+9026,2026-03-22,8,298,Visita,Pedido
+9027,2025-07-01,2,51,Positivação,Sem pedido
+9028,2025-12-31,1,17,Ligação,Pedido
+9029,2024-10-20,1,341,Ligação,Sem pedido
+9030,2025-07-12,6,340,Positivação,Sem pedido
+9031,2024-07-21,4,69,Positivação,Pedido
+9032,2024-10-12,2,34,Visita,Sem pedido
+9033,2025-03-02,8,298,Visita,Pedido
+9034,2025-02-14,8,233,Positivação,Pedido
+9035,2025-12-06,5,15,Ligação,Pedido
+9036,2024-09-19,7,256,Visita,Sem pedido
+9037,2024-11-03,1,222,Ligação,Reagendado
+9038,2025-11-22,3,46,Positivação,Sem pedido
+9039,2025-07-19,5,154,Visita,Sem pedido
+9040,2025-05-31,2,353,Visita,Sem pedido
+9041,2025-02-17,7,363,Positivação,Pedido
+9042,2026-01-19,4,253,Visita,Sem pedido
+9043,2024-12-07,5,88,Visita,Pedido
+9044,2025-07-21,5,173,Positivação,Reagendado
+9045,2024-12-03,5,335,Visita,Pedido
+9046,2026-02-22,6,293,Ligação,Sem pedido
+9047,2025-10-26,8,177,Visita,Pedido
+9048,2025-07-03,8,375,Visita,Pedido
+9049,2026-03-21,3,198,Visita,Sem pedido
+9050,2024-06-09,5,45,Positivação,Sem pedido
+9051,2024-05-14,8,396,Visita,Sem pedido
+9052,2025-06-27,2,303,Ligação,Sem pedido
+9053,2025-11-24,6,307,Ligação,Sem pedido
+9054,2026-01-05,5,172,Visita,Sem pedido
+9055,2026-02-08,8,390,Visita,Sem pedido
+9056,2024-05-02,5,305,Ligação,Pedido
+9057,2025-10-04,8,103,Ligação,Sem pedido
+9058,2025-04-10,6,250,Visita,Sem pedido
+9059,2025-01-06,7,363,Visita,Pedido
+9060,2026-02-03,1,341,Ligação,Pedido
+9061,2024-10-07,1,133,Positivação,Sem pedido
+9062,2025-11-05,8,40,Positivação,Reagendado
+9063,2026-03-23,8,35,Ligação,Reagendado
+9064,2024-09-30,8,124,Visita,Sem pedido
+9065,2026-02-17,1,17,Positivação,Pedido
+9066,2024-12-18,3,174,Visita,Pedido
+9067,2025-05-15,6,215,Visita,Pedido
+9068,2025-09-16,5,121,Ligação,Pedido
+9069,2024-11-16,6,159,Ligação,Sem pedido
+9070,2024-07-01,1,17,Positivação,Sem pedido
+9071,2025-03-10,5,13,Positivação,Sem pedido
+9072,2025-08-17,5,13,Visita,Pedido
+9073,2025-06-02,1,279,Ligação,Sem pedido
+9074,2025-09-09,3,200,Positivação,Pedido
+9075,2024-12-23,8,188,Visita,Pedido
+9076,2025-05-17,5,350,Ligação,Sem pedido
+9077,2026-02-20,3,129,Visita,Sem pedido
+9078,2024-11-09,5,260,Positivação,Reagendado
+9079,2024-12-20,6,288,Visita,Sem pedido
+9080,2025-07-02,1,17,Positivação,Pedido
+9081,2025-06-13,5,329,Positivação,Sem pedido
+9082,2024-05-10,5,345,Ligação,Sem pedido
+9083,2025-07-28,7,255,Ligação,Sem pedido
+9084,2025-11-15,5,131,Visita,Pedido
+9085,2025-12-24,1,296,Visita,Sem pedido
+9086,2024-08-05,8,309,Ligação,Sem pedido
+9087,2025-05-02,4,180,Visita,Pedido
+9088,2025-05-30,5,80,Ligação,Pedido
+9089,2024-08-12,6,155,Ligação,Sem pedido
+9090,2025-07-25,8,135,Positivação,Pedido
+9091,2026-02-26,1,14,Visita,Reagendado
+9092,2025-03-13,5,15,Positivação,Pedido
+9093,2024-07-21,1,130,Positivação,Pedido
+9094,2025-01-12,1,193,Positivação,Sem pedido
+9095,2026-03-28,1,133,Ligação,Sem pedido
+9096,2025-07-06,1,319,Positivação,Reagendado
+9097,2024-07-23,6,203,Visita,Reagendado
+9098,2025-06-14,5,269,Ligação,Sem pedido
+9099,2026-03-14,4,1,Ligação,Sem pedido
+9100,2024-09-04,8,183,Ligação,Sem pedido
+9101,2025-11-08,2,353,Visita,Pedido
+9102,2024-07-10,1,117,Ligação,Sem pedido
+9103,2024-08-12,5,91,Visita,Sem pedido
+9104,2025-10-07,1,297,Positivação,Sem pedido
+9105,2025-05-27,6,10,Visita,Sem pedido
+9106,2024-05-06,8,352,Ligação,Sem pedido
+9107,2025-01-02,6,196,Ligação,Pedido
+9108,2025-08-18,6,264,Positivação,Reagendado
+9109,2025-10-27,8,309,Ligação,Pedido
+9110,2024-11-18,8,176,Ligação,Pedido
+9111,2026-04-08,4,63,Positivação,Pedido
+9112,2025-10-25,3,314,Visita,Pedido
+9113,2025-06-21,6,250,Ligação,Sem pedido
+9114,2025-09-09,6,205,Ligação,Sem pedido
+9115,2024-09-23,6,202,Ligação,Sem pedido
+9116,2025-11-19,1,75,Ligação,Sem pedido
+9117,2025-12-09,3,314,Ligação,Sem pedido
+9118,2025-04-03,2,224,Ligação,Reagendado
+9119,2026-03-24,3,93,Ligação,Sem pedido
+9120,2026-03-13,4,69,Positivação,Pedido
+9121,2026-01-30,8,135,Ligação,Pedido
+9122,2024-06-21,3,90,Visita,Reagendado
+9123,2025-12-08,7,204,Visita,Pedido
+9124,2025-09-21,2,302,Visita,Pedido
+9125,2025-06-13,1,53,Positivação,Pedido
+9126,2024-12-04,8,368,Visita,Sem pedido
+9127,2024-07-25,2,187,Positivação,Pedido
+9128,2024-06-06,6,185,Positivação,Pedido
+9129,2025-05-22,5,178,Positivação,Sem pedido
+9130,2025-08-16,2,137,Visita,Sem pedido
+9131,2024-11-20,8,183,Ligação,Sem pedido
+9132,2024-07-12,6,92,Positivação,Reagendado
+9133,2025-07-10,6,373,Ligação,Pedido
+9134,2026-02-09,5,334,Ligação,Pedido
+9135,2025-11-12,1,275,Visita,Sem pedido
+9136,2024-10-10,4,120,Ligação,Reagendado
+9137,2024-10-04,4,395,Ligação,Sem pedido
+9138,2025-09-09,3,29,Positivação,Sem pedido
+9139,2025-08-02,1,319,Positivação,Pedido
+9140,2025-11-24,6,378,Ligação,Reagendado
+9141,2024-11-30,6,196,Ligação,Pedido
+9142,2025-07-15,7,237,Visita,Pedido
+9143,2025-10-26,5,259,Ligação,Reagendado
+9144,2025-11-13,8,89,Positivação,Sem pedido
+9145,2025-12-30,1,41,Ligação,Pedido
+9146,2024-06-19,6,79,Positivação,Reagendado
+9147,2024-07-09,6,181,Ligação,Pedido
+9148,2025-12-31,5,26,Ligação,Pedido
+9149,2024-07-16,1,341,Ligação,Sem pedido
+9150,2025-08-21,1,279,Visita,Sem pedido
+9151,2025-08-14,8,390,Visita,Sem pedido
+9152,2025-11-21,8,40,Visita,Sem pedido
+9153,2026-04-01,5,382,Ligação,Sem pedido
+9154,2025-12-22,2,34,Ligação,Pedido
+9155,2026-01-06,5,91,Ligação,Pedido
+9156,2025-01-14,5,81,Ligação,Pedido
+9157,2024-07-25,4,278,Positivação,Pedido
+9158,2024-05-26,5,91,Positivação,Pedido
+9159,2026-03-16,5,291,Positivação,Sem pedido
+9160,2026-04-21,6,263,Positivação,Reagendado
+9161,2025-05-12,5,313,Ligação,Sem pedido
+9162,2025-02-09,7,105,Ligação,Sem pedido
+9163,2024-12-29,6,358,Positivação,Pedido
+9164,2025-05-18,5,172,Positivação,Reagendado
+9165,2024-07-04,4,120,Visita,Reagendado
+9166,2025-06-02,1,355,Ligação,Pedido
+9167,2025-07-26,1,27,Ligação,Sem pedido
+9168,2026-02-08,6,366,Positivação,Sem pedido
+9169,2024-05-29,2,327,Visita,Sem pedido
+9170,2024-07-14,4,266,Ligação,Pedido
+9171,2025-09-03,6,250,Visita,Sem pedido
+9172,2024-10-15,1,392,Visita,Sem pedido
+9173,2024-09-18,1,190,Positivação,Pedido
+9174,2025-08-16,3,129,Positivação,Pedido
+9175,2025-11-15,5,214,Positivação,Sem pedido
+9176,2025-10-29,6,384,Visita,Sem pedido
+9177,2025-08-23,1,14,Visita,Pedido
+9178,2024-11-13,3,169,Ligação,Pedido
+9179,2026-03-09,6,220,Positivação,Pedido
+9180,2024-05-02,1,43,Ligação,Sem pedido
+9181,2025-10-05,8,232,Ligação,Sem pedido
+9182,2024-05-11,5,80,Positivação,Sem pedido
+9183,2025-04-15,1,357,Positivação,Pedido
+9184,2025-05-26,3,93,Ligação,Pedido
+9185,2025-02-08,5,398,Ligação,Sem pedido
+9186,2025-01-24,8,351,Ligação,Sem pedido
+9187,2025-01-16,4,315,Ligação,Sem pedido
+9188,2025-02-20,5,33,Positivação,Pedido
+9189,2025-12-24,5,45,Ligação,Pedido
+9190,2025-03-21,5,248,Visita,Sem pedido
+9191,2025-10-15,6,203,Positivação,Pedido
+9192,2025-03-21,1,94,Ligação,Pedido
+9193,2024-07-01,3,314,Ligação,Reagendado
+9194,2024-06-11,8,211,Positivação,Pedido
+9195,2025-12-16,5,301,Visita,Pedido
+9196,2024-05-06,5,287,Positivação,Pedido
+9197,2025-12-14,5,99,Visita,Sem pedido
+9198,2026-01-17,7,101,Ligação,Reagendado
+9199,2024-05-25,5,145,Ligação,Pedido
+9200,2025-01-07,4,120,Ligação,Pedido
+9201,2025-09-28,5,228,Ligação,Pedido
+9202,2026-01-09,5,2,Ligação,Pedido
+9203,2024-06-21,1,359,Positivação,Sem pedido
+9204,2026-04-13,8,38,Ligação,Sem pedido
+9205,2024-11-14,8,54,Visita,Sem pedido
+9206,2025-03-20,7,363,Visita,Pedido
+9207,2025-11-01,6,306,Ligação,Sem pedido
+9208,2025-07-17,5,347,Ligação,Reagendado
+9209,2025-09-26,5,260,Ligação,Reagendado
+9210,2024-12-09,6,346,Positivação,Pedido
+9211,2024-09-06,3,90,Visita,Sem pedido
+9212,2026-03-06,1,113,Visita,Pedido
+9213,2025-01-23,5,81,Positivação,Sem pedido
+9214,2026-02-23,6,184,Visita,Pedido
+9215,2025-08-15,1,355,Positivação,Pedido
+9216,2025-01-06,8,124,Ligação,Sem pedido
+9217,2024-06-21,1,149,Positivação,Sem pedido
+9218,2025-04-29,4,201,Positivação,Sem pedido
+9219,2025-11-18,6,155,Ligação,Pedido
+9220,2024-05-22,5,110,Positivação,Sem pedido
+9221,2025-09-08,6,264,Visita,Reagendado
+9222,2025-02-06,5,313,Positivação,Sem pedido
+9223,2025-09-24,6,300,Visita,Reagendado
+9224,2025-02-16,5,162,Ligação,Sem pedido
+9225,2024-08-18,5,148,Ligação,Sem pedido
+9226,2025-03-02,5,115,Ligação,Pedido
+9227,2024-10-16,1,354,Ligação,Reagendado
+9228,2025-04-03,5,208,Visita,Pedido
+9229,2024-09-30,3,93,Positivação,Pedido
+9230,2026-02-14,6,141,Visita,Reagendado
+9231,2025-09-06,5,91,Positivação,Pedido
+9232,2025-08-16,7,255,Ligação,Sem pedido
+9233,2024-08-17,6,205,Ligação,Reagendado
+9234,2024-06-17,1,318,Positivação,Sem pedido
+9235,2025-09-14,5,398,Ligação,Sem pedido
+9236,2025-05-13,6,366,Visita,Sem pedido
+9237,2024-08-10,5,131,Visita,Pedido
+9238,2024-09-27,1,317,Ligação,Sem pedido
+9239,2024-12-03,6,366,Visita,Sem pedido
+9240,2025-10-20,8,368,Positivação,Sem pedido
+9241,2024-10-16,5,245,Ligação,Pedido
+9242,2024-10-06,7,150,Positivação,Sem pedido
+9243,2025-07-03,4,165,Positivação,Pedido
+9244,2024-08-06,8,176,Ligação,Reagendado
+9245,2026-04-12,3,90,Visita,Pedido
+9246,2025-05-22,5,382,Visita,Pedido
+9247,2025-09-21,5,291,Positivação,Pedido
+9248,2025-10-21,5,267,Ligação,Pedido
+9249,2025-09-09,5,212,Ligação,Pedido
+9250,2024-10-01,8,103,Positivação,Sem pedido
+9251,2024-10-12,7,255,Positivação,Sem pedido
+9252,2025-09-26,5,217,Positivação,Pedido
+9253,2025-01-17,1,324,Positivação,Pedido
+9254,2026-02-04,2,164,Ligação,Pedido
+9255,2025-02-20,3,221,Positivação,Pedido
+9256,2025-01-04,6,92,Positivação,Sem pedido
+9257,2025-10-04,8,351,Ligação,Pedido
+9258,2025-09-21,1,94,Visita,Pedido
+9259,2024-08-10,5,91,Visita,Pedido
+9260,2025-02-14,3,158,Positivação,Pedido
+9261,2025-05-15,1,156,Visita,Pedido
+9262,2026-04-12,5,330,Ligação,Pedido
+9263,2024-08-28,8,396,Ligação,Reagendado
+9264,2024-12-26,6,30,Positivação,Sem pedido
+9265,2024-08-12,5,110,Visita,Reagendado
+9266,2026-02-18,5,127,Visita,Pedido
+9267,2025-02-21,7,255,Visita,Sem pedido
+9268,2025-10-24,8,182,Positivação,Sem pedido
+9269,2025-08-28,6,185,Positivação,Reagendado
+9270,2025-08-19,2,224,Ligação,Pedido
+9271,2025-10-20,6,340,Positivação,Pedido
+9272,2026-03-09,4,379,Positivação,Pedido
+9273,2024-11-18,5,301,Visita,Sem pedido
+9274,2025-01-25,8,38,Positivação,Reagendado
+9275,2024-05-04,8,386,Positivação,Reagendado
+9276,2026-04-14,7,112,Visita,Pedido
+9277,2024-09-28,1,84,Visita,Pedido
+9278,2024-12-14,1,276,Positivação,Pedido
+9279,2025-12-21,6,223,Ligação,Pedido
+9280,2024-05-23,5,195,Visita,Pedido
+9281,2024-07-14,5,287,Visita,Sem pedido
+9282,2024-12-14,1,324,Positivação,Pedido
+9283,2026-04-01,1,270,Ligação,Sem pedido
+9284,2025-07-24,5,311,Ligação,Sem pedido
+9285,2024-05-10,8,103,Visita,Sem pedido
+9286,2025-09-17,3,4,Visita,Pedido
+9287,2025-06-05,5,331,Positivação,Pedido
+9288,2024-09-11,3,294,Positivação,Sem pedido
+9289,2024-07-27,2,372,Visita,Sem pedido
+9290,2024-05-23,4,7,Positivação,Sem pedido
+9291,2025-08-27,5,334,Ligação,Reagendado
+9292,2025-07-23,8,213,Positivação,Sem pedido
+9293,2025-02-26,2,282,Positivação,Reagendado
+9294,2024-12-11,3,364,Ligação,Pedido
+9295,2025-02-23,1,64,Visita,Pedido
+9296,2025-10-05,8,241,Visita,Reagendado
+9297,2024-08-08,5,212,Ligação,Pedido
+9298,2025-04-20,7,388,Visita,Pedido
+9299,2025-01-10,5,334,Visita,Reagendado
+9300,2025-11-01,5,248,Visita,Sem pedido
+9301,2024-08-17,4,123,Ligação,Reagendado
+9302,2024-11-07,5,243,Visita,Pedido
+9303,2024-07-27,3,371,Positivação,Pedido
+9304,2025-03-19,5,88,Ligação,Pedido
+9305,2025-09-10,3,364,Positivação,Sem pedido
+9306,2025-03-16,5,9,Positivação,Sem pedido
+9307,2024-05-19,7,112,Ligação,Pedido
+9308,2025-12-25,5,189,Ligação,Sem pedido
+9309,2025-03-08,7,52,Visita,Sem pedido
+9310,2025-07-11,6,358,Visita,Sem pedido
+9311,2024-07-29,4,120,Ligação,Pedido
+9312,2026-01-17,7,171,Ligação,Reagendado
+9313,2024-05-20,5,272,Positivação,Sem pedido
+9314,2024-08-27,5,342,Ligação,Sem pedido
+9315,2025-02-10,5,148,Visita,Pedido
+9316,2024-11-06,4,278,Ligação,Sem pedido
+9317,2025-07-23,6,159,Ligação,Sem pedido
+9318,2024-05-17,3,136,Visita,Pedido
+9319,2025-12-03,1,365,Visita,Reagendado
+9320,2025-05-14,6,196,Ligação,Pedido
+9321,2024-09-04,8,225,Ligação,Sem pedido
+9322,2025-04-30,1,64,Ligação,Pedido
+9323,2024-07-05,7,101,Ligação,Reagendado
+9324,2025-01-24,4,266,Visita,Sem pedido
+9325,2025-06-27,1,191,Ligação,Pedido
+9326,2026-03-10,5,345,Positivação,Sem pedido
+9327,2024-06-24,2,34,Positivação,Sem pedido
+9328,2025-05-08,3,273,Visita,Sem pedido
+9329,2026-04-13,6,293,Positivação,Sem pedido
+9330,2025-12-14,4,278,Positivação,Sem pedido
+9331,2024-07-06,5,189,Positivação,Pedido
+9332,2025-03-05,8,135,Positivação,Pedido
+9333,2026-01-30,5,147,Ligação,Pedido
+9334,2025-02-27,6,281,Visita,Reagendado
+9335,2024-07-06,6,220,Positivação,Pedido
+9336,2024-11-28,5,280,Positivação,Pedido
+9337,2026-01-18,8,227,Visita,Pedido
+9338,2025-09-09,7,47,Positivação,Sem pedido
+9339,2024-07-24,6,262,Ligação,Reagendado
+9340,2026-02-09,1,133,Ligação,Sem pedido
+9341,2024-07-07,5,214,Ligação,Reagendado
+9342,2025-07-05,7,47,Positivação,Pedido
+9343,2024-09-07,5,272,Ligação,Pedido
+9344,2025-10-20,3,200,Visita,Pedido
+9345,2024-10-18,7,321,Ligação,Sem pedido
+9346,2026-03-19,5,66,Ligação,Reagendado
+9347,2024-07-22,6,310,Visita,Sem pedido
+9348,2025-07-13,8,233,Positivação,Pedido
+9349,2024-05-07,5,33,Ligação,Reagendado
+9350,2026-04-19,1,320,Ligação,Pedido
+9351,2024-05-05,3,109,Ligação,Sem pedido
+9352,2025-11-24,8,167,Positivação,Sem pedido
+9353,2025-04-22,1,25,Positivação,Sem pedido
+9354,2025-01-03,5,147,Visita,Reagendado
+9355,2024-12-05,1,356,Ligação,Sem pedido
+9356,2025-05-09,1,356,Positivação,Pedido
+9357,2025-06-17,2,56,Positivação,Pedido
+9358,2026-03-18,8,386,Visita,Pedido
+9359,2024-11-17,3,371,Positivação,Sem pedido
+9360,2025-08-21,1,75,Positivação,Pedido
+9361,2024-10-04,5,342,Positivação,Pedido
+9362,2025-12-24,3,209,Ligação,Sem pedido
+9363,2024-05-13,6,223,Ligação,Reagendado
+9364,2025-10-30,5,377,Ligação,Pedido
+9365,2025-12-12,1,394,Ligação,Sem pedido
+9366,2025-12-22,5,218,Visita,Sem pedido
+9367,2024-10-19,4,151,Visita,Sem pedido
+9368,2026-03-21,3,273,Positivação,Sem pedido
+9369,2026-02-13,1,57,Positivação,Pedido
+9370,2024-08-13,1,41,Ligação,Sem pedido
+9371,2025-07-23,8,119,Positivação,Sem pedido
+9372,2024-11-07,5,342,Positivação,Sem pedido
+9373,2024-05-06,3,200,Ligação,Sem pedido
+9374,2025-03-29,6,79,Ligação,Pedido
+9375,2024-06-13,6,220,Positivação,Pedido
+9376,2024-06-24,1,17,Ligação,Pedido
+9377,2026-02-19,5,325,Positivação,Reagendado
+9378,2025-07-30,1,85,Visita,Sem pedido
+9379,2025-11-16,8,163,Positivação,Sem pedido
+9380,2025-02-13,3,95,Ligação,Sem pedido
+9381,2025-09-22,3,126,Positivação,Sem pedido
+9382,2024-05-10,6,181,Positivação,Sem pedido
+9383,2024-09-27,7,101,Ligação,Sem pedido
+9384,2025-02-25,5,274,Positivação,Sem pedido
+9385,2025-09-10,4,1,Positivação,Sem pedido
+9386,2025-02-10,6,337,Visita,Sem pedido
+9387,2026-01-07,6,316,Ligação,Sem pedido
+9388,2024-09-19,3,95,Ligação,Pedido
+9389,2024-06-13,2,42,Positivação,Reagendado
+9390,2024-06-29,8,188,Ligação,Sem pedido
+9391,2024-11-20,5,26,Ligação,Reagendado
+9392,2026-01-29,2,56,Visita,Pedido
+9393,2025-03-17,7,336,Visita,Pedido
+9394,2025-05-13,1,365,Ligação,Sem pedido
+9395,2025-12-06,2,42,Ligação,Sem pedido
+9396,2025-06-14,4,63,Positivação,Sem pedido
+9397,2024-10-29,1,25,Positivação,Sem pedido
+9398,2025-09-03,1,85,Visita,Sem pedido
+9399,2025-12-31,7,171,Visita,Reagendado
+9400,2026-03-15,1,268,Positivação,Sem pedido
+9401,2026-04-02,7,52,Positivação,Sem pedido
+9402,2025-10-12,7,255,Visita,Reagendado
+9403,2025-08-19,4,395,Visita,Pedido
+9404,2024-06-20,4,44,Positivação,Sem pedido
+9405,2025-02-14,1,385,Visita,Pedido
+9406,2025-09-29,7,299,Positivação,Pedido
+9407,2025-01-21,4,266,Positivação,Sem pedido
+9408,2024-08-23,6,252,Positivação,Sem pedido
+9409,2026-03-18,1,133,Ligação,Sem pedido
+9410,2025-09-06,5,367,Positivação,Pedido
+9411,2026-03-11,6,36,Positivação,Sem pedido
+9412,2025-07-03,4,292,Positivação,Sem pedido
+9413,2025-06-04,8,213,Visita,Pedido
+9414,2024-07-25,3,209,Visita,Pedido
+9415,2025-07-17,5,33,Positivação,Pedido
+9416,2026-03-27,8,54,Ligação,Pedido
+9417,2024-05-02,6,251,Positivação,Reagendado
+9418,2025-06-20,1,75,Visita,Sem pedido
+9419,2025-12-05,5,212,Ligação,Sem pedido
+9420,2024-08-20,5,214,Ligação,Sem pedido
+9421,2025-03-18,5,147,Visita,Pedido
+9422,2025-08-08,1,279,Visita,Sem pedido
+9423,2024-10-02,5,377,Visita,Reagendado
+9424,2025-02-21,4,107,Positivação,Sem pedido
+9425,2025-01-21,6,346,Ligação,Sem pedido
+9426,2025-06-13,7,111,Ligação,Pedido
+9427,2025-11-15,5,312,Ligação,Pedido
+9428,2026-03-18,5,81,Positivação,Sem pedido
+9429,2026-03-08,4,165,Visita,Reagendado
+9430,2025-05-19,5,376,Ligação,Reagendado
+9431,2026-03-02,8,352,Ligação,Pedido
+9432,2025-02-19,2,327,Visita,Pedido
+9433,2025-03-18,6,196,Ligação,Pedido
+9434,2024-12-25,4,44,Positivação,Sem pedido
+9435,2024-06-04,6,185,Ligação,Sem pedido
+9436,2025-07-23,8,351,Ligação,Sem pedido
+9437,2024-06-28,5,24,Ligação,Pedido
+9438,2025-10-28,5,162,Ligação,Pedido
+9439,2026-04-18,5,157,Visita,Pedido
+9440,2024-10-17,5,329,Ligação,Sem pedido
+9441,2026-02-13,4,70,Ligação,Sem pedido
+9442,2024-06-28,7,112,Ligação,Pedido
+9443,2025-08-02,1,84,Ligação,Sem pedido
+9444,2025-01-13,8,188,Ligação,Pedido
+9445,2025-05-24,8,351,Positivação,Pedido
+9446,2025-09-01,1,332,Ligação,Sem pedido
+9447,2025-08-04,8,249,Ligação,Sem pedido
+9448,2024-07-10,5,348,Visita,Sem pedido
+9449,2024-10-09,6,306,Positivação,Sem pedido
+9450,2024-08-17,5,377,Positivação,Pedido
+9451,2025-11-10,5,387,Visita,Sem pedido
+9452,2025-11-09,8,18,Positivação,Pedido
+9453,2024-10-14,5,326,Ligação,Sem pedido
+9454,2026-01-16,6,55,Ligação,Pedido
+9455,2025-05-11,5,240,Visita,Sem pedido
+9456,2024-09-08,1,175,Visita,Reagendado
+9457,2025-08-16,7,237,Visita,Pedido
+9458,2024-10-06,3,210,Ligação,Sem pedido
+9459,2025-06-15,6,76,Positivação,Pedido
+9460,2025-06-14,8,168,Visita,Pedido
+9461,2024-08-13,6,36,Visita,Reagendado
+9462,2024-05-15,7,361,Ligação,Pedido
+9463,2026-03-01,2,56,Positivação,Pedido
+9464,2026-02-17,6,197,Positivação,Pedido
+9465,2024-05-21,8,163,Positivação,Pedido
+9466,2025-09-24,1,270,Positivação,Pedido
+9467,2025-07-03,8,167,Visita,Pedido
+9468,2025-06-23,5,350,Visita,Sem pedido
+9469,2024-11-11,5,325,Visita,Pedido
+9470,2024-07-29,5,271,Visita,Reagendado
+9471,2026-01-25,8,227,Ligação,Reagendado
+9472,2025-03-27,4,67,Visita,Pedido
+9473,2025-07-24,5,99,Ligação,Pedido
+9474,2025-05-29,7,277,Visita,Pedido
+9475,2026-04-03,5,173,Visita,Pedido
+9476,2025-08-06,1,317,Positivação,Reagendado
+9477,2025-11-10,1,83,Ligação,Pedido
+9478,2026-01-17,4,201,Ligação,Reagendado
+9479,2026-02-21,6,261,Positivação,Sem pedido
+9480,2024-06-28,8,309,Positivação,Sem pedido
+9481,2024-11-19,3,174,Visita,Sem pedido
+9482,2024-10-03,7,381,Positivação,Pedido
+9483,2024-10-22,3,140,Visita,Sem pedido
+9484,2026-01-28,3,371,Positivação,Pedido
+9485,2025-12-22,1,354,Ligação,Sem pedido
+9486,2024-06-21,4,389,Visita,Sem pedido
+9487,2025-07-12,5,121,Positivação,Pedido
+9488,2025-02-23,7,111,Ligação,Sem pedido
+9489,2025-12-25,6,340,Ligação,Pedido
+9490,2024-10-06,6,293,Ligação,Sem pedido
+9491,2024-10-17,1,268,Ligação,Sem pedido
+9492,2025-10-10,1,365,Ligação,Reagendado
+9493,2025-02-21,5,99,Positivação,Sem pedido
+9494,2024-07-25,8,298,Ligação,Pedido
+9495,2025-02-24,5,240,Visita,Pedido
+9496,2026-02-26,5,269,Ligação,Pedido
+9497,2025-03-10,2,282,Positivação,Pedido
+9498,2025-01-02,2,56,Positivação,Reagendado
+9499,2026-03-05,5,3,Positivação,Sem pedido
+9500,2026-01-07,2,372,Ligação,Pedido
+9501,2025-05-09,8,38,Ligação,Sem pedido
+9502,2025-11-14,8,135,Ligação,Reagendado
+9503,2025-05-24,2,194,Positivação,Pedido
+9504,2024-06-06,1,324,Visita,Pedido
+9505,2024-12-09,3,143,Positivação,Pedido
+9506,2025-04-02,1,392,Ligação,Sem pedido
+9507,2025-06-08,4,44,Positivação,Sem pedido
+9508,2024-11-05,6,71,Positivação,Reagendado
+9509,2026-01-01,1,85,Ligação,Pedido
+9510,2025-02-16,8,177,Positivação,Sem pedido
+9511,2025-03-13,2,247,Visita,Reagendado
+9512,2025-04-12,8,167,Positivação,Sem pedido
+9513,2025-08-25,6,197,Positivação,Sem pedido
+9514,2026-01-11,8,298,Visita,Pedido
+9515,2024-12-07,5,86,Positivação,Sem pedido
+9516,2024-12-21,7,277,Positivação,Reagendado
+9517,2025-06-03,5,114,Positivação,Sem pedido
+9518,2026-01-16,2,102,Positivação,Pedido
+9519,2026-04-12,6,185,Positivação,Pedido
+9520,2025-12-09,2,137,Visita,Pedido
+9521,2025-01-04,1,354,Positivação,Sem pedido
+9522,2026-03-17,4,118,Positivação,Pedido
+9523,2025-03-07,8,125,Visita,Sem pedido
+9524,2024-12-30,6,346,Positivação,Sem pedido
+9525,2026-01-05,7,58,Visita,Pedido
+9526,2026-01-30,8,241,Visita,Pedido
+9527,2024-08-26,5,86,Positivação,Pedido
+9528,2025-10-12,2,353,Ligação,Pedido
+9529,2025-11-25,6,60,Positivação,Sem pedido
+9530,2024-09-18,6,197,Ligação,Sem pedido
+9531,2024-11-25,3,29,Positivação,Pedido
+9532,2024-05-03,5,115,Positivação,Sem pedido
+9533,2025-05-12,5,206,Ligação,Sem pedido
+9534,2024-05-04,5,214,Visita,Sem pedido
+9535,2025-01-22,8,233,Positivação,Pedido
+9536,2025-06-13,5,330,Ligação,Pedido
+9537,2025-10-06,8,265,Positivação,Pedido
+9538,2025-08-24,6,366,Visita,Pedido
+9539,2026-04-10,8,396,Ligação,Sem pedido
+9540,2025-12-19,5,345,Positivação,Reagendado
+9541,2026-02-08,5,3,Positivação,Reagendado
+9542,2025-07-03,2,303,Ligação,Pedido
+9543,2025-10-23,5,26,Ligação,Sem pedido
+9544,2025-09-08,6,205,Ligação,Reagendado
+9545,2025-09-14,4,201,Visita,Sem pedido
+9546,2024-08-01,3,49,Positivação,Pedido
+9547,2025-11-13,5,45,Positivação,Sem pedido
+9548,2024-08-06,4,21,Positivação,Pedido
+9549,2024-11-06,5,131,Visita,Reagendado
+9550,2025-06-19,5,162,Ligação,Sem pedido
+9551,2025-06-27,6,346,Positivação,Pedido
+9552,2024-10-16,5,9,Positivação,Pedido
+9553,2025-09-11,5,81,Ligação,Pedido
+9554,2026-03-05,8,396,Ligação,Pedido
+9555,2024-05-14,4,315,Ligação,Sem pedido
+9556,2025-09-26,6,383,Positivação,Reagendado
+9557,2025-10-28,6,358,Ligação,Pedido
+9558,2025-10-30,6,185,Positivação,Sem pedido
+9559,2024-08-23,4,266,Ligação,Pedido
+9560,2025-03-24,1,244,Visita,Pedido
+9561,2025-05-26,5,387,Ligação,Pedido
+9562,2025-01-31,6,378,Visita,Sem pedido
+9563,2025-09-29,2,282,Positivação,Pedido
+9564,2024-07-13,6,142,Ligação,Pedido
+9565,2025-02-03,5,387,Ligação,Sem pedido
+9566,2024-05-30,5,344,Ligação,Pedido
+9567,2025-10-23,7,20,Ligação,Pedido
+9568,2024-05-19,6,300,Visita,Sem pedido
+9569,2025-10-31,4,67,Visita,Pedido
+9570,2025-01-06,4,266,Ligação,Sem pedido
+9571,2024-08-09,1,62,Visita,Sem pedido
+9572,2026-01-22,6,261,Positivação,Sem pedido
+9573,2025-12-04,6,383,Positivação,Reagendado
+9574,2025-02-08,8,211,Visita,Reagendado
+9575,2025-06-19,5,99,Visita,Pedido
+9576,2026-01-01,5,313,Positivação,Sem pedido
+9577,2026-02-14,8,139,Ligação,Pedido
+9578,2025-02-19,6,346,Positivação,Sem pedido
+9579,2026-01-25,5,240,Ligação,Pedido
+9580,2024-06-11,5,291,Positivação,Pedido
+9581,2024-08-19,6,250,Visita,Pedido
+9582,2024-08-25,4,128,Positivação,Sem pedido
+9583,2024-09-15,5,66,Positivação,Sem pedido
+9584,2025-10-18,5,301,Visita,Reagendado
+9585,2025-10-11,4,120,Ligação,Pedido
+9586,2025-05-29,4,266,Visita,Pedido
+9587,2025-10-25,8,232,Ligação,Sem pedido
+9588,2024-10-23,2,96,Visita,Pedido
+9589,2024-10-09,5,301,Positivação,Pedido
+9590,2025-05-05,3,304,Positivação,Pedido
+9591,2024-06-01,5,78,Ligação,Pedido
+9592,2026-03-05,5,9,Ligação,Sem pedido
+9593,2024-11-18,8,119,Positivação,Sem pedido
+9594,2025-02-26,5,217,Ligação,Sem pedido
+9595,2026-02-15,8,37,Positivação,Pedido
+9596,2025-07-06,5,45,Visita,Pedido
+9597,2025-11-13,6,322,Positivação,Reagendado
+9598,2024-08-06,3,46,Visita,Sem pedido
+9599,2024-09-13,4,179,Visita,Sem pedido
+9600,2024-11-15,8,73,Visita,Sem pedido
+9601,2026-01-17,8,386,Ligação,Sem pedido
+9602,2025-12-08,8,19,Positivação,Sem pedido
+9603,2024-07-15,5,214,Visita,Pedido
+9604,2026-03-07,2,164,Visita,Sem pedido
+9605,2026-01-03,5,15,Visita,Pedido
+9606,2025-09-08,5,260,Positivação,Sem pedido
+9607,2025-10-13,5,138,Ligação,Pedido
+9608,2025-02-27,8,100,Visita,Pedido
+9609,2025-02-15,7,381,Positivação,Pedido
+9610,2026-03-24,5,312,Visita,Pedido
+9611,2024-05-06,5,212,Positivação,Sem pedido
+9612,2024-06-07,1,27,Positivação,Reagendado
+9613,2024-08-06,4,118,Positivação,Sem pedido
+9614,2025-11-05,6,181,Visita,Sem pedido
+9615,2024-08-04,5,330,Ligação,Pedido
+9616,2026-03-13,8,38,Positivação,Sem pedido
+9617,2025-09-21,5,5,Positivação,Sem pedido
+9618,2026-03-10,6,55,Visita,Pedido
+9619,2025-05-11,5,398,Positivação,Pedido
+9620,2024-10-16,5,323,Positivação,Pedido
+9621,2025-09-20,5,329,Positivação,Pedido
+9622,2025-05-04,8,226,Visita,Sem pedido
+9623,2024-06-16,4,120,Ligação,Sem pedido
+9624,2024-12-23,1,339,Visita,Reagendado
+9625,2024-06-10,5,377,Ligação,Pedido
+9626,2024-08-04,1,57,Ligação,Reagendado
+9627,2026-02-08,5,243,Visita,Pedido
+9628,2024-11-06,1,320,Ligação,Sem pedido
+9629,2025-05-16,1,75,Ligação,Sem pedido
+9630,2024-10-25,5,305,Ligação,Sem pedido
+9631,2025-11-05,3,29,Visita,Sem pedido
+9632,2025-12-17,8,54,Ligação,Sem pedido
+9633,2025-10-22,1,193,Positivação,Sem pedido
+9634,2026-04-18,6,322,Ligação,Sem pedido
+9635,2025-08-07,6,23,Positivação,Pedido
+9636,2025-02-21,1,84,Positivação,Reagendado
+9637,2025-04-27,1,297,Visita,Sem pedido
+9638,2025-02-20,7,101,Visita,Sem pedido
+9639,2025-08-01,2,303,Ligação,Sem pedido
+9640,2025-02-28,6,141,Ligação,Sem pedido
+9641,2024-11-07,3,169,Positivação,Sem pedido
+9642,2024-05-19,6,36,Positivação,Reagendado
+9643,2026-01-16,5,305,Visita,Sem pedido
+9644,2025-02-27,6,378,Positivação,Sem pedido
+9645,2024-06-08,8,103,Ligação,Reagendado
+9646,2026-04-16,6,300,Visita,Reagendado
+9647,2024-08-27,8,265,Visita,Pedido
+9648,2026-02-21,3,93,Visita,Sem pedido
+9649,2025-10-16,5,347,Ligação,Sem pedido
+9650,2024-09-05,5,216,Visita,Pedido
+9651,2024-12-15,8,226,Visita,Reagendado
+9652,2024-06-16,1,354,Positivação,Pedido
+9653,2026-02-15,3,140,Visita,Reagendado
+9654,2026-02-19,5,325,Ligação,Reagendado
+9655,2026-01-25,1,22,Positivação,Pedido
+9656,2025-11-22,5,127,Positivação,Sem pedido
+9657,2024-12-10,1,297,Ligação,Pedido
+9658,2026-04-19,1,53,Positivação,Sem pedido
+9659,2026-03-24,3,273,Positivação,Pedido
+9660,2024-05-12,1,355,Visita,Reagendado
+9661,2025-12-07,5,218,Ligação,Sem pedido
+9662,2024-12-23,5,195,Visita,Sem pedido
+9663,2024-06-05,1,43,Ligação,Pedido
+9664,2025-10-13,6,358,Visita,Pedido
+9665,2026-03-11,5,326,Positivação,Sem pedido
+9666,2025-05-06,3,364,Ligação,Pedido
+9667,2026-01-04,5,127,Ligação,Reagendado
+9668,2024-05-28,6,196,Visita,Pedido
+9669,2026-01-18,5,88,Visita,Pedido
+9670,2026-04-18,7,321,Visita,Reagendado
+9671,2025-01-17,5,82,Ligação,Pedido
+9672,2025-10-06,7,171,Visita,Pedido
+9673,2025-10-14,5,269,Visita,Pedido
+9674,2025-03-15,6,373,Visita,Pedido
+9675,2025-08-06,5,228,Ligação,Reagendado
+9676,2024-11-10,4,48,Visita,Pedido
+9677,2026-03-14,5,146,Ligação,Pedido
+9678,2025-12-19,5,173,Ligação,Sem pedido
+9679,2026-02-16,1,68,Ligação,Reagendado
+9680,2025-07-23,3,200,Positivação,Sem pedido
+9681,2025-11-04,6,199,Ligação,Sem pedido
+9682,2025-07-10,8,226,Positivação,Sem pedido
+9683,2024-11-15,6,161,Positivação,Sem pedido
+9684,2024-09-05,8,125,Ligação,Sem pedido
+9685,2025-06-06,6,373,Visita,Reagendado
+9686,2024-10-30,6,23,Positivação,Reagendado
+9687,2024-07-08,1,222,Ligação,Pedido
+9688,2025-03-23,7,374,Positivação,Pedido
+9689,2025-07-24,4,44,Ligação,Reagendado
+9690,2025-08-17,3,134,Positivação,Pedido
+9691,2024-12-19,1,229,Positivação,Pedido
+9692,2024-05-31,5,377,Ligação,Pedido
+9693,2024-09-06,4,8,Ligação,Reagendado
+9694,2025-07-16,1,365,Ligação,Pedido
+9695,2025-05-01,5,121,Positivação,Sem pedido
+9696,2024-06-27,5,104,Positivação,Sem pedido
+9697,2024-09-07,8,28,Visita,Reagendado
+9698,2025-07-01,6,322,Positivação,Pedido
+9699,2024-05-29,3,140,Ligação,Pedido
+9700,2024-10-12,4,63,Positivação,Pedido
+9701,2024-08-28,7,58,Ligação,Sem pedido
+9702,2025-06-15,8,168,Positivação,Sem pedido
+9703,2025-01-16,1,357,Ligação,Pedido
+9704,2026-01-06,7,336,Ligação,Sem pedido
+9705,2025-10-21,8,135,Ligação,Pedido
+9706,2026-02-04,3,46,Positivação,Pedido
+9707,2024-07-31,8,18,Positivação,Pedido
+9708,2025-03-05,4,292,Positivação,Pedido
+9709,2024-08-30,1,324,Visita,Sem pedido
+9710,2024-05-18,1,75,Ligação,Reagendado
+9711,2025-11-08,2,164,Ligação,Pedido
+9712,2025-02-13,5,259,Positivação,Sem pedido
+9713,2024-12-01,5,345,Positivação,Sem pedido
+9714,2024-09-27,1,57,Ligação,Sem pedido
+9715,2024-06-17,2,353,Positivação,Sem pedido
+9716,2025-01-28,3,116,Visita,Pedido
+9717,2025-03-06,5,377,Ligação,Reagendado
+9718,2024-09-28,4,8,Visita,Reagendado
+9719,2026-03-13,6,288,Positivação,Sem pedido
+9720,2025-02-01,5,342,Ligação,Sem pedido
+9721,2024-08-23,6,281,Visita,Sem pedido
+9722,2026-03-27,1,83,Ligação,Reagendado
+9723,2025-03-24,1,244,Ligação,Sem pedido
+9724,2025-06-24,3,134,Visita,Pedido
+9725,2024-09-06,2,34,Visita,Sem pedido
+9726,2025-06-26,5,236,Ligação,Pedido
+9727,2025-08-05,5,240,Ligação,Pedido
+9728,2024-05-16,8,232,Ligação,Reagendado
+9729,2025-07-21,1,117,Positivação,Reagendado
+9730,2025-04-14,5,399,Positivação,Sem pedido
+9731,2025-08-07,5,391,Visita,Reagendado
+9732,2025-10-06,2,372,Ligação,Sem pedido
+9733,2024-12-29,1,186,Positivação,Sem pedido
+9734,2025-05-12,5,248,Positivação,Pedido
+9735,2026-03-01,3,158,Ligação,Sem pedido
+9736,2025-02-01,6,76,Positivação,Sem pedido
+9737,2026-02-10,8,167,Ligação,Pedido
+9738,2025-10-09,5,243,Ligação,Reagendado
+9739,2025-03-13,5,305,Positivação,Pedido
+9740,2025-03-17,8,73,Positivação,Reagendado
+9741,2025-07-16,5,5,Visita,Pedido
+9742,2024-08-31,8,124,Ligação,Pedido
+9743,2024-09-09,1,319,Visita,Pedido
+9744,2024-06-21,3,364,Positivação,Sem pedido
+9745,2024-07-03,8,352,Positivação,Sem pedido
+9746,2025-02-26,5,311,Ligação,Pedido
+9747,2025-05-04,5,9,Positivação,Sem pedido
+9748,2024-12-25,8,343,Positivação,Pedido
+9749,2026-04-10,8,89,Ligação,Sem pedido
+9750,2025-03-22,8,103,Visita,Pedido
+9751,2026-03-09,3,143,Positivação,Pedido
+9752,2025-10-26,5,231,Visita,Sem pedido
+9753,2025-07-31,4,107,Visita,Sem pedido
+9754,2026-02-26,5,91,Positivação,Pedido
+9755,2024-10-19,2,11,Ligação,Pedido
+9756,2024-11-08,1,149,Ligação,Pedido
+9757,2025-02-01,1,296,Positivação,Reagendado
+9758,2025-10-21,2,282,Positivação,Sem pedido
+9759,2025-06-25,6,60,Ligação,Pedido
+9760,2025-06-16,6,170,Visita,Reagendado
+9761,2025-02-23,6,383,Positivação,Sem pedido
+9762,2025-10-02,1,275,Visita,Sem pedido
+9763,2025-05-18,5,127,Positivação,Pedido
+9764,2025-03-23,5,33,Positivação,Reagendado
+9765,2024-07-17,7,112,Ligação,Pedido
+9766,2026-01-24,2,11,Ligação,Sem pedido
+9767,2024-09-26,6,307,Ligação,Sem pedido
+9768,2025-11-14,6,358,Visita,Pedido
+9769,2025-12-14,1,166,Positivação,Sem pedido
+9770,2026-03-05,8,35,Positivação,Sem pedido
+9771,2025-07-05,8,390,Ligação,Sem pedido
+9772,2025-11-16,3,140,Ligação,Reagendado
+9773,2024-10-18,1,94,Ligação,Pedido
+9774,2024-06-23,1,229,Positivação,Sem pedido
+9775,2025-10-01,8,380,Ligação,Pedido
+9776,2024-10-01,8,352,Ligação,Reagendado
+9777,2024-05-18,1,207,Positivação,Reagendado
+9778,2026-03-02,8,380,Positivação,Pedido
+9779,2025-09-14,8,375,Visita,Sem pedido
+9780,2024-10-23,5,326,Ligação,Pedido
+9781,2025-01-15,6,72,Ligação,Sem pedido
+9782,2025-02-12,4,31,Visita,Pedido
+9783,2024-08-25,5,382,Visita,Reagendado
+9784,2024-06-16,7,237,Visita,Pedido
+9785,2025-09-08,2,51,Visita,Reagendado
+9786,2024-10-27,8,125,Visita,Sem pedido
+9787,2025-11-04,1,268,Visita,Reagendado
+9788,2025-06-28,8,351,Ligação,Sem pedido
+9789,2024-12-10,6,215,Positivação,Sem pedido
+9790,2024-08-15,8,119,Ligação,Sem pedido
+9791,2025-09-22,5,272,Positivação,Sem pedido
+9792,2025-05-03,5,269,Positivação,Pedido
+9793,2025-11-16,8,225,Positivação,Pedido
+9794,2026-01-14,1,83,Visita,Pedido
+9795,2026-04-13,5,377,Visita,Pedido
+9796,2025-01-13,2,247,Ligação,Reagendado
+9797,2024-09-27,8,103,Visita,Reagendado
+9798,2024-10-22,3,294,Positivação,Sem pedido
+9799,2026-04-03,8,135,Visita,Pedido
+9800,2025-08-28,5,39,Positivação,Sem pedido
+9801,2025-12-07,5,217,Visita,Pedido
+9802,2024-06-29,2,282,Ligação,Reagendado
+9803,2025-10-28,5,173,Positivação,Pedido
+9804,2024-10-13,1,190,Visita,Pedido
+9805,2024-07-21,3,371,Visita,Pedido
+9806,2026-02-02,5,260,Positivação,Pedido
+9807,2024-12-14,6,262,Visita,Sem pedido
+9808,2024-08-05,7,299,Visita,Sem pedido
+9809,2025-03-01,6,72,Ligação,Sem pedido
+9810,2025-09-30,3,294,Visita,Pedido
+9811,2025-08-12,8,183,Ligação,Pedido
+9812,2025-11-02,8,265,Ligação,Pedido
+9813,2024-11-18,4,123,Ligação,Pedido
+9814,2025-11-25,6,55,Ligação,Sem pedido
+9815,2025-05-06,6,77,Ligação,Sem pedido
+9816,2025-11-30,8,397,Positivação,Sem pedido
+9817,2025-08-20,4,21,Positivação,Pedido
+9818,2024-10-29,1,108,Ligação,Sem pedido
+9819,2026-02-10,8,167,Positivação,Pedido
+9820,2024-06-23,3,200,Visita,Pedido
+9821,2025-03-19,6,141,Visita,Sem pedido
+9822,2025-10-04,6,76,Visita,Sem pedido
+9823,2025-09-17,1,149,Visita,Sem pedido
+9824,2026-02-13,8,177,Positivação,Sem pedido
+9825,2025-10-25,1,14,Visita,Pedido
+9826,2025-01-30,3,136,Ligação,Sem pedido
+9827,2024-12-05,7,381,Visita,Sem pedido
+9828,2025-11-10,6,262,Visita,Pedido
+9829,2024-11-05,8,119,Ligação,Sem pedido
+9830,2025-10-22,4,395,Visita,Sem pedido
+9831,2025-01-21,5,348,Ligação,Sem pedido
+9832,2025-05-04,5,344,Positivação,Pedido
+9833,2026-02-24,2,152,Positivação,Sem pedido
+9834,2024-06-27,4,180,Visita,Sem pedido
+9835,2024-08-21,5,329,Visita,Pedido
+9836,2026-01-21,7,105,Ligação,Sem pedido
+9837,2025-12-09,8,349,Ligação,Sem pedido
+9838,2024-09-02,2,219,Positivação,Sem pedido
+9839,2025-02-23,6,220,Ligação,Pedido
+9840,2024-06-05,5,344,Ligação,Pedido
+9841,2025-10-31,8,106,Ligação,Sem pedido
+9842,2024-05-23,1,244,Visita,Reagendado
+9843,2025-03-05,4,395,Visita,Sem pedido
+9844,2024-09-07,5,173,Positivação,Pedido
+9845,2024-05-15,1,149,Ligação,Pedido
+9846,2025-05-14,8,89,Positivação,Sem pedido
+9847,2024-05-28,2,327,Ligação,Sem pedido
+9848,2024-12-06,6,202,Positivação,Pedido
+9849,2025-01-02,5,236,Positivação,Reagendado
+9850,2024-12-10,3,93,Visita,Pedido
+9851,2025-02-27,5,400,Visita,Pedido
+9852,2024-06-15,8,125,Visita,Pedido
+9853,2025-07-23,6,161,Ligação,Sem pedido
+9854,2024-10-25,6,384,Visita,Pedido
+9855,2025-08-06,5,212,Visita,Reagendado
+9856,2026-04-05,5,248,Ligação,Sem pedido
+9857,2025-08-22,8,103,Ligação,Pedido
+9858,2025-01-04,5,345,Ligação,Pedido
+9859,2025-06-30,4,31,Ligação,Pedido
+9860,2026-01-17,6,307,Ligação,Sem pedido
+9861,2024-07-29,6,293,Ligação,Pedido
+9862,2024-11-28,5,131,Positivação,Sem pedido
+9863,2025-03-29,7,277,Visita,Reagendado
+9864,2026-03-01,4,379,Ligação,Pedido
+9865,2025-10-20,8,40,Visita,Reagendado
+9866,2025-08-08,1,130,Visita,Sem pedido
+9867,2025-03-03,5,12,Ligação,Reagendado
+9868,2025-03-06,5,325,Visita,Sem pedido
+9869,2025-02-23,6,196,Ligação,Pedido
+9870,2025-01-29,3,49,Visita,Sem pedido
+9871,2026-02-09,6,251,Positivação,Sem pedido
+9872,2025-09-04,1,319,Positivação,Pedido
+9873,2025-05-31,5,15,Ligação,Sem pedido
+9874,2025-02-01,5,305,Positivação,Pedido
+9875,2024-05-12,3,126,Visita,Sem pedido
+9876,2026-03-11,1,57,Positivação,Sem pedido
+9877,2026-04-02,8,227,Positivação,Reagendado
+9878,2025-02-20,6,346,Positivação,Reagendado
+9879,2025-01-15,5,173,Positivação,Pedido
+9880,2024-05-03,1,285,Positivação,Sem pedido
+9881,2025-07-27,3,46,Visita,Pedido
+9882,2024-12-23,1,68,Positivação,Sem pedido
+9883,2024-09-27,8,225,Positivação,Pedido
+9884,2025-11-23,3,90,Visita,Sem pedido
+9885,2025-01-19,3,304,Positivação,Pedido
+9886,2026-04-14,5,260,Ligação,Reagendado
+9887,2025-09-23,5,13,Ligação,Reagendado
+9888,2025-11-06,8,246,Ligação,Pedido
+9889,2026-03-16,1,43,Positivação,Reagendado
+9890,2025-12-17,2,372,Visita,Pedido
+9891,2025-12-23,8,37,Visita,Pedido
+9892,2026-04-19,1,27,Positivação,Pedido
+9893,2025-02-19,5,9,Visita,Sem pedido
+9894,2025-12-24,6,369,Positivação,Reagendado
+9895,2026-02-12,2,96,Ligação,Sem pedido
+9896,2025-11-02,8,390,Visita,Pedido
+9897,2025-02-09,1,17,Ligação,Reagendado
+9898,2024-10-21,8,124,Visita,Sem pedido
+9899,2026-03-04,6,159,Positivação,Sem pedido
+9900,2025-06-28,5,217,Ligação,Sem pedido
+9901,2026-03-12,3,29,Visita,Sem pedido
+9902,2024-11-17,6,71,Ligação,Sem pedido
+9903,2025-02-27,2,219,Visita,Reagendado
+9904,2025-07-28,1,317,Positivação,Sem pedido
+9905,2024-11-12,5,313,Positivação,Sem pedido
+9906,2025-12-15,3,4,Positivação,Sem pedido
+9907,2025-01-30,6,310,Visita,Pedido
+9908,2024-11-24,2,152,Visita,Sem pedido
+9909,2026-01-26,5,13,Ligação,Pedido
+9910,2025-06-05,3,364,Ligação,Reagendado
+9911,2026-03-26,5,313,Positivação,Sem pedido
+9912,2024-12-11,3,308,Visita,Reagendado
+9913,2024-11-19,4,67,Visita,Sem pedido
+9914,2024-06-05,1,166,Ligação,Pedido
+9915,2024-12-18,6,337,Visita,Pedido
+9916,2024-10-15,3,136,Positivação,Pedido
+9917,2025-06-13,4,120,Visita,Pedido
+9918,2025-02-07,5,172,Positivação,Pedido
+9919,2025-04-15,8,352,Ligação,Sem pedido
+9920,2025-07-26,5,323,Positivação,Pedido
+9921,2026-01-16,6,192,Ligação,Sem pedido
+9922,2025-06-11,6,199,Ligação,Sem pedido
+9923,2026-04-10,5,311,Ligação,Sem pedido
+9924,2025-09-05,1,149,Positivação,Reagendado
+9925,2025-12-16,1,222,Positivação,Sem pedido
+9926,2024-12-06,7,336,Positivação,Pedido
+9927,2025-06-05,7,58,Visita,Reagendado
+9928,2025-10-12,4,63,Ligação,Pedido
+9929,2025-04-28,7,47,Ligação,Pedido
+9930,2026-02-09,1,279,Visita,Sem pedido
+9931,2025-05-26,1,354,Positivação,Pedido
+9932,2024-05-11,8,182,Visita,Sem pedido
+9933,2026-01-01,3,4,Positivação,Sem pedido
+9934,2025-08-02,8,351,Ligação,Pedido
+9935,2025-05-21,8,183,Ligação,Pedido
+9936,2026-04-07,4,254,Positivação,Sem pedido
+9937,2026-03-09,4,278,Positivação,Pedido
+9938,2025-04-05,8,309,Visita,Reagendado
+9939,2024-09-02,6,242,Visita,Pedido
+9940,2025-05-23,8,35,Positivação,Sem pedido
+9941,2024-06-19,1,193,Positivação,Pedido
+9942,2025-01-16,6,203,Visita,Sem pedido
+9943,2026-03-16,5,45,Ligação,Reagendado
+9944,2025-05-28,5,33,Visita,Pedido
+9945,2025-08-06,6,316,Positivação,Sem pedido
+9946,2024-10-10,6,55,Positivação,Pedido
+9947,2025-11-09,5,287,Positivação,Sem pedido
+9948,2024-10-03,5,326,Positivação,Reagendado
+9949,2025-11-04,7,58,Positivação,Sem pedido
+9950,2024-05-02,1,275,Positivação,Reagendado
+9951,2025-06-19,3,210,Ligação,Pedido
+9952,2025-06-11,6,242,Visita,Pedido
+9953,2026-02-21,4,360,Visita,Sem pedido
+9954,2026-02-17,8,309,Ligação,Pedido
+9955,2026-02-22,1,279,Visita,Sem pedido
+9956,2024-06-11,6,72,Visita,Sem pedido
+9957,2024-11-18,5,331,Visita,Sem pedido
+9958,2024-08-10,5,45,Positivação,Sem pedido
+9959,2024-06-06,8,290,Positivação,Sem pedido
+9960,2025-12-16,8,106,Visita,Pedido
+9961,2024-07-02,8,349,Visita,Pedido
+9962,2025-07-03,1,186,Ligação,Sem pedido
+9963,2025-01-07,5,178,Ligação,Reagendado
+9964,2024-10-04,6,358,Ligação,Pedido
+9965,2025-01-13,8,168,Visita,Pedido
+9966,2024-11-26,5,9,Visita,Sem pedido
+9967,2025-12-31,7,388,Ligação,Pedido
+9968,2024-10-29,4,87,Visita,Sem pedido
+9969,2026-01-19,5,110,Ligação,Pedido
+9970,2024-10-21,6,184,Ligação,Sem pedido
+9971,2025-01-27,5,240,Ligação,Pedido
+9972,2025-02-27,2,160,Positivação,Pedido
+9973,2024-11-07,5,323,Positivação,Sem pedido
+9974,2024-07-22,7,374,Visita,Sem pedido
+9975,2026-01-23,8,35,Visita,Sem pedido
+9976,2024-12-16,1,317,Positivação,Pedido
+9977,2025-02-12,6,316,Positivação,Pedido
+9978,2025-02-02,5,145,Ligação,Pedido
+9979,2026-04-10,6,366,Positivação,Pedido
+9980,2025-04-07,1,362,Ligação,Reagendado
+9981,2025-03-05,3,294,Positivação,Pedido
+9982,2026-02-09,1,84,Ligação,Pedido
+9983,2024-10-21,2,56,Positivação,Pedido
+9984,2024-05-30,1,275,Positivação,Pedido
+9985,2026-01-14,6,250,Ligação,Sem pedido
+9986,2026-03-27,3,136,Ligação,Sem pedido
+9987,2024-10-05,7,52,Ligação,Reagendado
+9988,2025-04-18,7,336,Positivação,Sem pedido
+9989,2025-03-27,1,153,Visita,Pedido
+9990,2024-07-30,1,339,Ligação,Sem pedido
+9991,2026-04-18,3,209,Positivação,Pedido
+9992,2024-10-08,1,275,Ligação,Pedido
+9993,2025-12-02,8,349,Visita,Reagendado
+9994,2026-01-22,8,233,Visita,Sem pedido
+9995,2024-11-22,8,390,Ligação,Pedido
+9996,2025-05-08,5,245,Positivação,Sem pedido
+9997,2024-05-11,4,120,Visita,Reagendado
+9998,2024-10-30,6,77,Visita,Pedido
+9999,2025-11-13,6,289,Visita,Sem pedido
+10000,2024-05-27,8,230,Positivação,Pedido
+10001,2024-12-27,1,385,Visita,Pedido
+10002,2024-12-16,6,79,Positivação,Pedido
+10003,2025-11-28,8,37,Positivação,Sem pedido
+10004,2024-06-05,1,62,Ligação,Pedido
+10005,2025-12-22,5,377,Visita,Reagendado
+10006,2026-04-01,1,222,Ligação,Sem pedido
+10007,2026-03-16,5,367,Visita,Sem pedido
+10008,2026-04-08,3,126,Visita,Pedido
+10009,2025-01-24,8,38,Ligação,Pedido
+10010,2025-10-17,3,116,Visita,Pedido
+10011,2024-12-18,6,181,Positivação,Reagendado
+10012,2024-11-04,6,322,Ligação,Sem pedido
+10013,2024-12-28,5,114,Positivação,Sem pedido
+10014,2025-08-20,4,128,Visita,Sem pedido
+10015,2025-02-06,4,123,Ligação,Pedido
+10016,2025-04-07,6,262,Positivação,Sem pedido
+10017,2025-08-28,5,335,Visita,Reagendado
+10018,2025-10-31,1,94,Positivação,Sem pedido
+10019,2025-08-04,5,121,Ligação,Sem pedido
+10020,2024-06-10,7,150,Ligação,Sem pedido
+10021,2026-01-05,5,13,Visita,Sem pedido
+10022,2024-09-21,5,26,Visita,Pedido
+10023,2026-04-17,5,259,Ligação,Pedido
+10024,2025-03-22,5,311,Positivação,Pedido
+10025,2026-03-31,8,257,Ligação,Pedido
+10026,2024-06-10,1,275,Ligação,Reagendado
+10027,2024-12-31,5,259,Ligação,Sem pedido
+10028,2024-05-17,6,203,Positivação,Sem pedido
+10029,2026-02-28,1,64,Visita,Sem pedido
+10030,2024-08-18,1,41,Positivação,Sem pedido
+10031,2024-11-20,6,288,Ligação,Reagendado
+10032,2026-01-22,5,162,Visita,Reagendado
+10033,2026-02-22,5,216,Ligação,Sem pedido
+10034,2026-02-24,6,185,Positivação,Pedido
+10035,2024-08-17,1,193,Ligação,Pedido
+10036,2026-02-14,6,205,Ligação,Sem pedido
+10037,2024-10-22,6,203,Positivação,Sem pedido
+10038,2025-04-12,6,340,Positivação,Pedido
+10039,2024-05-28,6,373,Visita,Pedido
+10040,2024-12-09,6,184,Ligação,Reagendado
+10041,2026-01-10,2,327,Positivação,Reagendado
+10042,2026-03-26,7,112,Ligação,Pedido
+10043,2025-08-25,1,285,Ligação,Reagendado
+10044,2026-04-19,6,383,Positivação,Sem pedido
+10045,2025-09-30,5,195,Ligação,Sem pedido
+10046,2025-04-02,6,60,Visita,Pedido
+10047,2025-08-04,3,134,Ligação,Sem pedido
+10048,2024-12-09,4,67,Ligação,Pedido
+10049,2024-11-27,8,135,Visita,Sem pedido
+10050,2025-03-06,4,238,Positivação,Reagendado
+10051,2026-01-24,1,149,Visita,Sem pedido
+10052,2025-03-18,5,26,Ligação,Reagendado
+10053,2025-12-27,3,364,Visita,Pedido
+10054,2024-07-18,6,196,Ligação,Pedido
+10055,2025-02-14,7,111,Positivação,Pedido
+10056,2026-01-30,5,280,Visita,Sem pedido
+10057,2026-03-14,8,163,Visita,Reagendado
+10058,2024-08-24,8,258,Ligação,Pedido
+10059,2025-09-27,3,116,Visita,Pedido
+10060,2024-06-21,2,303,Visita,Pedido
+10061,2025-08-15,5,157,Visita,Sem pedido
+10062,2025-02-19,3,46,Positivação,Pedido
+10063,2024-08-05,5,173,Visita,Pedido
+10064,2024-08-24,6,122,Visita,Sem pedido
+10065,2025-09-18,7,381,Visita,Pedido
+10066,2024-09-04,8,167,Ligação,Sem pedido
+10067,2024-10-08,8,351,Positivação,Pedido
+10068,2026-04-16,4,180,Positivação,Sem pedido
+10069,2024-08-05,5,231,Positivação,Pedido
+10070,2026-03-11,1,357,Ligação,Sem pedido
+10071,2026-03-25,6,192,Visita,Reagendado
+10072,2025-06-06,8,125,Ligação,Sem pedido
+10073,2024-10-26,1,284,Visita,Reagendado
+10074,2025-05-22,1,276,Positivação,Pedido
+10075,2024-08-11,8,183,Ligação,Sem pedido
+10076,2025-06-07,5,398,Ligação,Pedido
+10077,2024-08-07,3,200,Visita,Pedido
+10078,2024-06-11,1,62,Ligação,Pedido
+10079,2025-04-22,5,376,Positivação,Sem pedido
+10080,2026-04-10,8,343,Ligação,Pedido
+10081,2024-07-04,4,128,Visita,Pedido
+10082,2025-12-31,7,101,Visita,Pedido
+10083,2026-04-02,8,65,Positivação,Reagendado
+10084,2026-04-04,1,25,Ligação,Pedido
+10085,2024-07-05,8,351,Ligação,Sem pedido
+10086,2024-07-22,8,230,Positivação,Reagendado
+10087,2026-04-09,5,305,Visita,Sem pedido
+10088,2025-11-26,2,152,Positivação,Pedido
+10089,2024-06-30,1,85,Positivação,Pedido
+10090,2025-12-04,5,162,Positivação,Pedido
+10091,2024-08-20,6,378,Ligação,Sem pedido
+10092,2024-12-06,6,72,Ligação,Reagendado
+10093,2024-06-13,2,96,Positivação,Pedido
+10094,2025-06-28,5,81,Positivação,Sem pedido
+10095,2024-11-17,6,202,Ligação,Sem pedido
+10096,2025-05-03,8,352,Positivação,Sem pedido
+10097,2025-08-14,1,113,Positivação,Sem pedido
+10098,2025-05-22,1,385,Ligação,Reagendado
+10099,2025-01-08,8,106,Positivação,Sem pedido
+10100,2025-08-06,1,156,Positivação,Pedido
+10101,2025-12-29,6,155,Ligação,Reagendado
+10102,2024-10-01,5,12,Ligação,Reagendado
+10103,2024-10-08,2,247,Positivação,Sem pedido
+10104,2024-07-17,3,169,Positivação,Sem pedido
+10105,2024-08-19,4,70,Positivação,Sem pedido
+10106,2024-05-11,2,56,Positivação,Sem pedido
+10107,2025-05-17,6,252,Ligação,Reagendado
+10108,2025-06-06,1,83,Visita,Sem pedido
+10109,2025-04-18,5,218,Ligação,Sem pedido
+10110,2024-07-09,4,254,Ligação,Pedido
+10111,2024-09-10,6,223,Positivação,Pedido
+10112,2025-08-24,8,97,Visita,Pedido
+10113,2024-06-24,5,81,Ligação,Sem pedido
+10114,2025-11-03,4,179,Ligação,Sem pedido
+10115,2025-03-14,3,169,Visita,Sem pedido
+10116,2025-06-19,6,378,Visita,Sem pedido
+10117,2025-06-19,5,74,Positivação,Sem pedido
+10118,2024-08-24,1,222,Ligação,Pedido
+10119,2025-07-23,6,122,Positivação,Pedido
+10120,2024-06-07,4,128,Visita,Pedido
+10121,2026-02-05,1,68,Ligação,Sem pedido
+10122,2024-09-19,8,188,Visita,Pedido
+10123,2025-06-04,2,224,Positivação,Sem pedido
+10124,2024-09-15,5,333,Visita,Pedido
+10125,2024-07-12,1,113,Ligação,Pedido
+10126,2025-03-05,6,310,Positivação,Reagendado
+10127,2026-02-24,5,295,Positivação,Pedido
+10128,2025-01-29,8,35,Visita,Pedido
+10129,2024-07-22,5,342,Visita,Sem pedido
+10130,2026-02-17,7,237,Positivação,Pedido
+10131,2025-12-20,8,390,Positivação,Sem pedido
+10132,2024-10-13,5,313,Ligação,Sem pedido
+10133,2026-02-21,5,311,Positivação,Pedido
+10134,2025-05-06,7,101,Ligação,Pedido
+10135,2025-03-09,2,42,Positivação,Pedido
+10136,2025-04-11,8,230,Ligação,Reagendado
+10137,2025-11-28,5,382,Ligação,Sem pedido
+10138,2024-11-04,4,292,Positivação,Sem pedido
+10139,2024-10-05,5,218,Visita,Sem pedido
+10140,2026-01-27,8,232,Positivação,Sem pedido
+10141,2025-06-29,1,153,Positivação,Sem pedido
+10142,2025-06-07,8,211,Ligação,Reagendado
+10143,2024-09-25,2,247,Visita,Pedido
+10144,2026-01-19,1,62,Positivação,Sem pedido
+10145,2025-03-12,8,393,Ligação,Pedido
+10146,2024-09-28,6,76,Visita,Pedido
+10147,2025-03-26,7,381,Positivação,Pedido
+10148,2025-01-13,1,108,Ligação,Pedido
+10149,2026-02-05,6,55,Visita,Sem pedido
+10150,2025-07-01,2,327,Ligação,Pedido
+10151,2025-06-14,4,1,Ligação,Sem pedido
+10152,2025-11-19,8,298,Ligação,Reagendado
+10153,2025-02-25,6,366,Visita,Sem pedido
+10154,2024-10-08,5,147,Visita,Reagendado
+10155,2025-11-27,6,264,Visita,Pedido
+10156,2025-09-29,2,302,Ligação,Pedido
+10157,2024-12-17,6,185,Visita,Sem pedido
+10158,2025-07-02,6,384,Ligação,Sem pedido
+10159,2025-06-24,4,70,Ligação,Sem pedido
+10160,2025-01-08,1,62,Positivação,Pedido
+10161,2025-09-24,3,129,Positivação,Sem pedido
+10162,2025-04-04,2,219,Ligação,Sem pedido
+10163,2026-02-21,4,201,Ligação,Sem pedido
+10164,2025-05-28,8,396,Ligação,Reagendado
+10165,2024-11-15,5,400,Ligação,Reagendado
+10166,2024-11-04,6,316,Ligação,Sem pedido
+10167,2025-06-04,8,351,Positivação,Pedido
+10168,2024-08-10,1,318,Positivação,Pedido
+10169,2026-03-29,5,33,Positivação,Pedido
+10170,2025-06-19,8,226,Positivação,Reagendado
+10171,2025-08-06,5,228,Positivação,Pedido
+10172,2025-04-19,1,229,Visita,Reagendado
+10173,2024-09-05,3,109,Ligação,Sem pedido
+10174,2025-03-16,1,297,Positivação,Pedido
+10175,2024-05-03,7,370,Visita,Sem pedido
+10176,2025-01-16,1,64,Visita,Sem pedido
+10177,2025-09-21,4,69,Visita,Pedido
+10178,2025-09-20,1,117,Visita,Sem pedido
+10179,2025-03-04,6,383,Ligação,Sem pedido
+10180,2025-11-19,4,151,Ligação,Sem pedido
+10181,2024-07-18,6,181,Visita,Sem pedido
+10182,2025-10-18,1,57,Ligação,Sem pedido
+10183,2025-11-20,4,21,Ligação,Sem pedido
+10184,2024-09-05,5,189,Positivação,Pedido
+10185,2026-03-01,8,352,Ligação,Pedido
+10186,2025-01-21,5,376,Ligação,Sem pedido
+10187,2024-09-10,6,203,Ligação,Reagendado
+10188,2025-01-16,6,77,Positivação,Sem pedido
+10189,2025-03-27,2,152,Positivação,Sem pedido
+10190,2025-10-16,6,192,Positivação,Sem pedido
+10191,2025-12-03,5,328,Positivação,Reagendado
+10192,2024-12-02,5,212,Visita,Sem pedido
+10193,2024-12-13,5,236,Visita,Pedido
+10194,2025-11-24,6,340,Visita,Pedido
+10195,2026-01-12,8,182,Visita,Reagendado
+10196,2024-11-17,8,211,Positivação,Pedido
+10197,2025-02-20,6,203,Visita,Pedido
+10198,2024-12-06,8,225,Visita,Sem pedido
+10199,2024-05-09,5,78,Visita,Pedido
+10200,2025-08-11,8,351,Visita,Reagendado
+10201,2025-06-06,5,326,Visita,Pedido
+10202,2024-09-06,2,11,Visita,Pedido
+10203,2024-12-26,5,32,Positivação,Sem pedido
+10204,2025-11-21,1,75,Ligação,Pedido
+10205,2026-01-10,4,1,Positivação,Pedido
+10206,2025-01-13,5,387,Positivação,Sem pedido
+10207,2025-03-13,7,105,Visita,Sem pedido
+10208,2024-09-26,8,163,Ligação,Pedido
+10209,2025-01-13,8,73,Visita,Sem pedido
+10210,2024-08-07,6,346,Ligação,Reagendado
+10211,2025-07-23,1,43,Visita,Reagendado
+10212,2025-03-25,5,328,Ligação,Sem pedido
+10213,2024-10-13,5,146,Ligação,Pedido
+10214,2025-09-03,3,198,Positivação,Pedido
+10215,2025-10-11,8,28,Ligação,Pedido
+10216,2025-05-10,6,72,Ligação,Pedido
+10217,2025-10-03,5,231,Visita,Pedido
+10218,2025-01-21,6,346,Positivação,Sem pedido
+10219,2024-10-21,8,290,Visita,Sem pedido
+10220,2025-03-11,5,26,Ligação,Sem pedido
+10221,2025-02-19,4,235,Visita,Reagendado
+10222,2024-05-27,4,254,Visita,Reagendado
+10223,2024-10-25,1,339,Ligação,Pedido
+10224,2025-11-20,5,206,Positivação,Sem pedido
+10225,2024-10-07,1,193,Visita,Sem pedido
+10226,2024-06-02,1,318,Positivação,Reagendado
+10227,2025-02-15,4,389,Visita,Sem pedido
+10228,2024-08-15,6,293,Visita,Pedido
+10229,2025-08-15,1,320,Ligação,Sem pedido
+10230,2026-04-19,5,218,Positivação,Pedido
+10231,2026-02-18,1,22,Ligação,Pedido
+10232,2025-04-26,1,339,Visita,Pedido
+10233,2025-06-20,7,234,Visita,Pedido
+10234,2024-08-31,1,359,Ligação,Reagendado
+10235,2025-11-28,4,278,Positivação,Reagendado
+10236,2025-11-28,5,291,Ligação,Reagendado
+10237,2025-04-19,8,226,Visita,Sem pedido
+10238,2026-01-13,8,352,Ligação,Reagendado
+10239,2026-02-06,6,77,Positivação,Sem pedido
+10240,2026-03-30,2,34,Positivação,Pedido
+10241,2025-10-17,1,191,Visita,Reagendado
+10242,2026-03-13,3,93,Positivação,Reagendado
+10243,2025-07-27,1,394,Positivação,Pedido
+10244,2024-12-27,1,153,Ligação,Sem pedido
+10245,2025-07-23,6,55,Ligação,Reagendado
+10246,2025-04-20,1,355,Ligação,Reagendado
+10247,2024-06-21,5,329,Positivação,Pedido
+10248,2025-08-30,1,285,Ligação,Pedido
+10249,2024-08-21,5,45,Ligação,Sem pedido
+10250,2025-09-06,6,181,Positivação,Pedido
+10251,2026-02-02,6,71,Visita,Pedido
+10252,2025-11-15,5,260,Ligação,Pedido
+10253,2024-07-03,3,29,Visita,Pedido
+10254,2025-03-10,5,382,Visita,Sem pedido
+10255,2026-02-05,5,5,Ligação,Sem pedido
+10256,2025-04-23,5,178,Visita,Pedido
+10257,2024-10-16,5,243,Ligação,Pedido
+10258,2024-08-05,8,258,Positivação,Pedido
+10259,2024-08-05,4,180,Visita,Sem pedido
+10260,2025-05-31,4,395,Ligação,Pedido
+10261,2026-01-28,8,28,Ligação,Sem pedido
+10262,2024-09-19,1,191,Ligação,Pedido
+10263,2025-04-20,1,14,Visita,Pedido
+10264,2024-12-25,5,334,Ligação,Sem pedido
+10265,2024-05-27,8,397,Ligação,Pedido
+10266,2025-01-16,1,117,Ligação,Sem pedido
+10267,2025-06-19,6,251,Positivação,Pedido
+10268,2024-05-22,3,174,Positivação,Sem pedido
+10269,2025-04-02,3,314,Positivação,Sem pedido
+10270,2025-02-14,1,362,Visita,Pedido
+10271,2024-06-16,3,46,Ligação,Pedido
+10272,2025-06-17,2,137,Visita,Reagendado
+10273,2024-10-23,3,371,Visita,Sem pedido
+10274,2026-03-02,4,67,Visita,Reagendado
+10275,2025-12-05,5,330,Visita,Reagendado
+10276,2024-05-29,8,390,Positivação,Sem pedido
+10277,2025-12-10,5,132,Visita,Pedido
+10278,2024-07-15,1,284,Positivação,Pedido
+10279,2025-08-28,4,180,Positivação,Reagendado
+10280,2025-06-11,8,309,Positivação,Pedido
+10281,2024-11-28,6,196,Ligação,Pedido
+10282,2025-12-16,6,23,Visita,Reagendado
+10283,2025-02-13,1,318,Ligação,Sem pedido
+10284,2025-03-15,1,359,Visita,Pedido
+10285,2024-06-12,4,254,Visita,Sem pedido
+10286,2024-07-16,1,354,Ligação,Pedido
+10287,2025-02-07,5,146,Visita,Pedido
+10288,2024-10-03,8,393,Positivação,Reagendado
+10289,2026-04-18,8,351,Visita,Pedido
+10290,2024-07-24,6,252,Visita,Reagendado
+10291,2024-08-25,3,129,Positivação,Pedido
+10292,2025-08-17,5,172,Positivação,Reagendado
+10293,2025-11-26,5,344,Visita,Sem pedido
+10294,2024-05-01,4,235,Ligação,Reagendado
+10295,2025-05-01,7,20,Positivação,Sem pedido
+10296,2025-05-01,3,169,Visita,Sem pedido
+10297,2026-04-03,1,318,Positivação,Pedido
+10298,2024-09-26,5,189,Positivação,Pedido
+10299,2025-10-18,1,355,Positivação,Pedido
+10300,2025-01-08,5,335,Ligação,Reagendado
+10301,2025-05-16,1,193,Positivação,Sem pedido
+10302,2026-01-20,5,312,Visita,Pedido
+10303,2025-05-07,4,69,Visita,Pedido
+10304,2024-06-30,1,17,Visita,Pedido
+10305,2025-07-21,8,54,Ligação,Pedido
+10306,2025-01-08,8,249,Positivação,Reagendado
+10307,2024-11-28,2,11,Positivação,Pedido
+10308,2025-10-22,2,303,Visita,Pedido
+10309,2024-11-04,3,174,Visita,Sem pedido
+10310,2024-09-30,8,35,Positivação,Pedido
+10311,2025-07-24,1,207,Ligação,Sem pedido
+10312,2025-09-20,2,327,Visita,Sem pedido
+10313,2025-01-27,4,266,Ligação,Pedido
+10314,2025-02-03,5,33,Positivação,Pedido
+10315,2026-02-27,5,217,Ligação,Sem pedido
+10316,2026-02-16,3,200,Ligação,Pedido
+10317,2024-12-24,8,351,Ligação,Pedido
+10318,2024-06-04,5,291,Visita,Sem pedido
+10319,2026-01-01,1,133,Ligação,Reagendado
+10320,2024-10-11,2,96,Ligação,Pedido
+10321,2025-12-01,4,118,Visita,Pedido
+10322,2026-04-20,5,114,Positivação,Sem pedido
+10323,2024-10-16,5,231,Visita,Sem pedido
+10324,2025-03-13,5,311,Positivação,Pedido
+10325,2024-05-05,5,74,Visita,Reagendado
+10326,2025-05-29,8,38,Ligação,Pedido
+10327,2025-04-28,6,141,Ligação,Pedido
+10328,2024-06-09,5,398,Positivação,Sem pedido
+10329,2025-09-17,5,334,Ligação,Reagendado
+10330,2025-07-19,2,42,Positivação,Reagendado
+10331,2024-06-15,5,287,Positivação,Reagendado
+10332,2025-10-01,1,191,Ligação,Pedido
+10333,2025-07-29,1,191,Positivação,Reagendado
+10334,2024-10-01,8,213,Positivação,Pedido
+10335,2024-11-17,7,111,Ligação,Pedido
+10336,2025-08-04,5,243,Ligação,Pedido
+10337,2025-02-19,5,323,Visita,Sem pedido
+10338,2025-07-08,2,42,Visita,Reagendado
+10339,2025-09-07,2,16,Positivação,Sem pedido
+10340,2025-09-02,8,241,Ligação,Reagendado
+10341,2025-06-10,8,380,Positivação,Pedido
+10342,2025-05-16,5,248,Positivação,Sem pedido
+10343,2025-05-15,6,23,Ligação,Pedido
+10344,2024-11-12,7,363,Ligação,Pedido
+10345,2025-03-14,7,336,Visita,Pedido
+10346,2025-06-13,3,126,Ligação,Sem pedido
+10347,2024-12-04,5,88,Ligação,Pedido
+10348,2025-04-02,5,212,Visita,Pedido
+10349,2025-06-07,6,264,Positivação,Pedido
+10350,2025-10-17,5,286,Positivação,Pedido
+10351,2025-10-24,6,378,Positivação,Sem pedido
+10352,2026-03-29,5,228,Ligação,Pedido
+10353,2024-06-19,5,272,Positivação,Pedido
+10354,2026-02-02,5,391,Positivação,Pedido
+10355,2025-04-02,1,275,Visita,Sem pedido
+10356,2024-05-07,5,331,Visita,Pedido
+10357,2024-12-31,2,338,Visita,Pedido
+10358,2025-12-30,1,17,Visita,Pedido
+10359,2024-07-22,6,202,Positivação,Reagendado
+10360,2024-12-31,6,251,Positivação,Pedido
+10361,2025-07-09,5,323,Visita,Pedido
+10362,2026-02-25,5,138,Ligação,Pedido
+10363,2024-10-04,1,14,Visita,Sem pedido
+10364,2025-03-13,3,209,Ligação,Reagendado
+10365,2025-07-21,4,253,Ligação,Reagendado
+10366,2025-11-02,5,173,Visita,Reagendado
+10367,2024-09-01,1,149,Visita,Sem pedido
+10368,2025-08-27,5,218,Visita,Pedido
+10369,2024-10-28,1,27,Ligação,Pedido
+10370,2025-06-30,6,61,Visita,Sem pedido
+10371,2026-03-10,1,117,Positivação,Pedido
+10372,2025-03-20,2,16,Ligação,Pedido
+10373,2024-07-07,5,91,Visita,Reagendado
+10374,2026-03-08,3,169,Ligação,Sem pedido
+10375,2024-05-25,5,305,Visita,Sem pedido
+10376,2026-01-13,6,288,Positivação,Sem pedido
+10377,2025-09-02,1,64,Visita,Pedido
+10378,2025-12-27,2,11,Positivação,Pedido
+10379,2024-08-21,1,53,Ligação,Sem pedido
+10380,2025-09-30,5,127,Visita,Pedido
+10381,2024-09-22,8,106,Ligação,Pedido
+10382,2026-04-04,5,189,Ligação,Sem pedido
+10383,2025-05-13,5,236,Ligação,Sem pedido
+10384,2025-03-07,5,399,Ligação,Reagendado
+10385,2026-04-16,6,316,Positivação,Pedido
+10386,2025-10-28,7,370,Positivação,Sem pedido
+10387,2024-06-25,6,142,Positivação,Sem pedido
+10388,2025-05-05,8,54,Visita,Pedido
+10389,2024-08-25,5,218,Positivação,Pedido
+10390,2025-08-06,1,357,Ligação,Reagendado
+10391,2025-07-15,1,117,Ligação,Reagendado
+10392,2024-12-20,6,306,Visita,Sem pedido
+10393,2026-01-30,1,186,Positivação,Sem pedido
+10394,2024-12-12,6,281,Ligação,Sem pedido
+10395,2024-12-21,7,321,Visita,Pedido
+10396,2025-03-31,7,381,Ligação,Sem pedido
+10397,2026-01-02,4,123,Positivação,Sem pedido
+10398,2025-06-25,2,42,Visita,Sem pedido
+10399,2024-05-06,8,28,Positivação,Sem pedido
+10400,2024-06-27,4,315,Ligação,Sem pedido
+10401,2024-12-20,7,237,Ligação,Reagendado
+10402,2024-07-31,4,120,Ligação,Pedido
+10403,2025-11-25,6,366,Visita,Sem pedido
+10404,2026-03-02,5,208,Visita,Pedido
+10405,2025-05-24,1,284,Positivação,Pedido
+10406,2025-09-19,8,106,Positivação,Pedido
+10407,2024-11-14,1,275,Visita,Sem pedido
+10408,2026-03-25,1,392,Visita,Sem pedido
+10409,2025-03-26,6,170,Positivação,Pedido
+10410,2025-02-27,3,109,Ligação,Reagendado
+10411,2024-11-04,5,172,Positivação,Reagendado
+10412,2026-04-20,3,136,Positivação,Sem pedido
+10413,2025-03-07,6,72,Positivação,Pedido
+10414,2024-12-09,7,255,Ligação,Pedido
+10415,2025-09-21,5,104,Visita,Sem pedido
+10416,2025-06-15,3,129,Positivação,Pedido
+10417,2026-03-29,5,280,Visita,Pedido
+10418,2024-12-30,7,58,Ligação,Reagendado
+10419,2025-06-05,5,15,Ligação,Pedido
+10420,2024-05-16,5,212,Positivação,Sem pedido
+10421,2024-07-07,2,224,Positivação,Sem pedido
+10422,2024-08-14,5,291,Positivação,Pedido
+10423,2025-07-15,5,13,Visita,Sem pedido
+10424,2025-03-24,5,80,Positivação,Sem pedido
+10425,2024-11-29,8,163,Ligação,Pedido
+10426,2025-09-30,6,307,Positivação,Reagendado
+10427,2024-06-03,5,344,Positivação,Pedido
+10428,2024-06-25,7,204,Visita,Pedido
+10429,2025-04-13,1,354,Ligação,Sem pedido
+10430,2024-08-16,7,277,Visita,Sem pedido
+10431,2024-05-25,6,79,Ligação,Sem pedido
+10432,2024-05-14,6,378,Positivação,Sem pedido
+10433,2024-06-11,7,363,Visita,Pedido
+10434,2025-03-10,3,93,Positivação,Pedido
+10435,2025-06-03,7,150,Positivação,Sem pedido
+10436,2026-01-16,5,342,Ligação,Pedido
+10437,2025-03-02,5,50,Visita,Sem pedido
+10438,2026-02-23,1,365,Visita,Reagendado
+10439,2024-12-13,5,189,Visita,Sem pedido
+10440,2024-11-23,5,323,Positivação,Pedido
+10441,2024-09-20,7,388,Positivação,Sem pedido
+10442,2026-02-18,5,45,Ligação,Sem pedido
+10443,2024-11-16,6,199,Visita,Sem pedido
+10444,2025-12-24,2,282,Visita,Pedido
+10445,2025-05-03,5,217,Visita,Sem pedido
+10446,2024-07-30,8,38,Ligação,Pedido
+10447,2026-01-21,5,280,Visita,Reagendado
+10448,2026-03-20,5,189,Positivação,Sem pedido
+10449,2025-08-25,5,295,Visita,Pedido
+10450,2026-02-24,7,105,Positivação,Pedido
+10451,2025-07-05,2,42,Visita,Pedido
+10452,2026-04-07,6,71,Positivação,Sem pedido
+10453,2026-03-11,5,189,Ligação,Sem pedido
+10454,2026-01-27,5,115,Ligação,Sem pedido
+10455,2025-01-25,1,285,Visita,Pedido
+10456,2026-01-09,5,45,Ligação,Pedido
+10457,2024-08-10,5,145,Visita,Pedido
+10458,2025-06-01,6,281,Ligação,Pedido
+10459,2024-12-22,5,335,Positivação,Sem pedido
+10460,2024-05-20,1,17,Positivação,Pedido
+10461,2025-07-09,6,220,Visita,Sem pedido
+10462,2024-08-03,5,305,Ligação,Pedido
+10463,2025-12-11,5,9,Visita,Sem pedido
+10464,2024-06-20,8,124,Ligação,Sem pedido
+10465,2025-08-30,7,101,Positivação,Pedido
+10466,2026-03-23,5,311,Positivação,Pedido
+10467,2025-08-12,3,136,Positivação,Pedido
+10468,2024-07-02,1,270,Ligação,Pedido
+10469,2024-09-10,7,171,Ligação,Sem pedido
+10470,2024-10-16,7,361,Ligação,Pedido
+10471,2025-06-01,1,190,Visita,Pedido
+10472,2025-10-02,6,281,Visita,Sem pedido
+10473,2026-04-19,1,27,Ligação,Sem pedido
+10474,2025-11-21,4,389,Visita,Sem pedido
+10475,2025-02-14,6,340,Ligação,Sem pedido
+10476,2025-08-19,7,58,Ligação,Sem pedido
+10477,2024-10-31,7,52,Visita,Sem pedido
+10478,2025-08-21,7,58,Positivação,Reagendado
+10479,2025-01-15,3,140,Ligação,Sem pedido
+10480,2025-06-22,5,189,Ligação,Sem pedido
+10481,2025-02-03,4,7,Ligação,Pedido
+10482,2024-06-18,5,81,Positivação,Pedido
+10483,2025-09-17,1,191,Positivação,Sem pedido
+10484,2025-08-26,6,122,Ligação,Pedido
+10485,2026-01-21,4,118,Positivação,Pedido
+10486,2025-12-20,1,190,Positivação,Pedido
+10487,2025-10-23,6,373,Ligação,Pedido
+10488,2025-02-14,1,43,Positivação,Pedido
+10489,2024-06-22,8,213,Visita,Pedido
+10490,2025-09-26,4,389,Positivação,Pedido
+10491,2025-10-12,8,28,Positivação,Pedido
+10492,2024-12-03,5,269,Positivação,Sem pedido
+10493,2025-02-21,5,334,Visita,Pedido
+10494,2025-02-07,7,299,Visita,Sem pedido
+10495,2025-06-22,5,15,Positivação,Pedido
+10496,2025-03-24,3,200,Ligação,Sem pedido
+10497,2025-04-15,6,192,Visita,Sem pedido
+10498,2025-06-21,5,367,Ligação,Pedido
+10499,2025-08-07,5,99,Positivação,Sem pedido
+10500,2024-10-24,8,106,Positivação,Reagendado
+10501,2024-08-03,2,302,Ligação,Pedido
+10502,2025-12-06,7,47,Visita,Pedido
+10503,2024-06-11,2,56,Visita,Reagendado
+10504,2025-03-01,6,288,Ligação,Reagendado
+10505,2024-08-06,6,264,Positivação,Pedido
+10506,2025-12-17,2,327,Positivação,Pedido
+10507,2025-08-12,1,75,Ligação,Reagendado
+10508,2025-09-25,6,181,Positivação,Reagendado
+10509,2025-06-26,4,238,Positivação,Pedido
+10510,2025-04-27,5,74,Visita,Pedido
+10511,2025-01-25,2,34,Visita,Sem pedido
+10512,2026-04-15,4,180,Visita,Pedido
+10513,2026-03-03,5,24,Ligação,Sem pedido
+10514,2025-03-05,5,81,Visita,Sem pedido
+10515,2025-01-01,1,22,Positivação,Reagendado
+10516,2025-07-10,5,376,Visita,Sem pedido
+10517,2025-05-08,5,344,Positivação,Sem pedido
+10518,2025-10-05,1,356,Visita,Pedido
+10519,2026-02-22,6,261,Visita,Pedido
+10520,2025-06-23,8,397,Visita,Pedido
+10521,2026-04-03,5,347,Visita,Pedido
+10522,2024-11-24,3,273,Ligação,Pedido
+10523,2024-05-19,1,244,Positivação,Sem pedido
+10524,2025-04-20,6,141,Positivação,Pedido
+10525,2024-08-07,6,59,Positivação,Reagendado
+10526,2026-03-03,1,275,Visita,Reagendado
+10527,2024-12-13,8,176,Visita,Pedido
+10528,2025-09-23,8,380,Visita,Pedido
+10529,2024-07-25,7,98,Ligação,Reagendado
+10530,2025-05-02,5,206,Ligação,Sem pedido
+10531,2025-08-13,5,260,Visita,Sem pedido
+10532,2025-04-01,8,40,Visita,Sem pedido
+10533,2025-09-21,5,104,Positivação,Pedido
+10534,2025-09-11,8,124,Visita,Sem pedido
+10535,2024-08-08,1,166,Ligação,Sem pedido
+10536,2026-04-14,8,241,Visita,Sem pedido
+10537,2024-08-05,2,152,Positivação,Pedido
+10538,2024-08-12,1,324,Ligação,Sem pedido
+10539,2025-09-24,5,115,Visita,Sem pedido
+10540,2025-05-25,1,320,Positivação,Pedido
+10541,2025-12-07,1,153,Positivação,Pedido
+10542,2025-10-10,7,171,Visita,Sem pedido
+10543,2024-09-10,6,316,Ligação,Sem pedido
+10544,2024-05-23,8,230,Visita,Sem pedido
+10545,2025-12-30,6,250,Visita,Pedido
+10546,2025-07-20,5,82,Visita,Sem pedido
+10547,2024-08-04,6,36,Positivação,Pedido
+10548,2025-06-30,8,28,Visita,Reagendado
+10549,2024-09-30,5,3,Ligação,Sem pedido
+10550,2026-01-11,7,363,Visita,Pedido
+10551,2025-02-09,8,351,Visita,Pedido
+10552,2025-05-24,5,248,Visita,Pedido
+10553,2025-04-16,5,348,Positivação,Reagendado
+10554,2025-12-17,6,281,Ligação,Pedido
+10555,2025-07-22,8,35,Visita,Pedido
+10556,2025-08-17,4,292,Positivação,Pedido
+10557,2025-10-22,5,305,Positivação,Reagendado
+10558,2024-12-05,3,46,Ligação,Pedido
+10559,2025-04-11,7,112,Visita,Pedido
+10560,2025-04-26,5,12,Visita,Pedido
+10561,2025-03-24,4,7,Ligação,Pedido
+10562,2026-04-18,6,197,Positivação,Pedido
+10563,2026-01-07,6,79,Ligação,Pedido
+10564,2026-03-15,1,27,Ligação,Sem pedido
+10565,2025-05-14,1,284,Visita,Reagendado
+10566,2025-02-11,5,110,Positivação,Pedido
+10567,2024-11-16,4,8,Visita,Pedido
+10568,2025-05-04,3,4,Ligação,Sem pedido
+10569,2026-01-09,8,397,Positivação,Reagendado
+10570,2025-03-04,6,122,Visita,Sem pedido
+10571,2024-07-25,2,239,Visita,Pedido
+10572,2025-03-17,8,103,Visita,Sem pedido
+10573,2025-11-23,1,22,Visita,Pedido
+10574,2025-12-13,3,29,Visita,Sem pedido
+10575,2024-09-21,8,35,Positivação,Sem pedido
+10576,2024-11-13,6,307,Ligação,Pedido
+10577,2026-01-23,1,362,Positivação,Sem pedido
+10578,2025-03-16,3,174,Visita,Reagendado
+10579,2024-12-23,5,32,Ligação,Pedido
+10580,2024-10-29,1,268,Ligação,Reagendado
+10581,2025-02-24,6,373,Visita,Reagendado
+10582,2026-02-02,8,380,Positivação,Pedido
+10583,2025-07-22,1,207,Positivação,Pedido
+10584,2024-09-26,8,163,Positivação,Pedido
+10585,2025-10-15,4,360,Positivação,Reagendado
+10586,2025-06-26,5,5,Ligação,Pedido
+10587,2025-05-29,5,121,Positivação,Sem pedido
+10588,2025-06-09,8,125,Visita,Sem pedido
+10589,2025-03-04,1,166,Ligação,Pedido
+10590,2024-09-12,3,93,Visita,Reagendado
+10591,2026-03-02,1,166,Visita,Sem pedido
+10592,2025-03-31,4,44,Visita,Pedido
+10593,2025-04-19,5,115,Positivação,Pedido
+10594,2025-01-29,8,257,Ligação,Pedido
+10595,2024-12-29,7,171,Positivação,Pedido
+10596,2024-11-11,3,136,Ligação,Sem pedido
+10597,2024-09-10,5,231,Positivação,Pedido
+10598,2025-03-18,6,61,Visita,Sem pedido
+10599,2025-05-10,3,46,Ligação,Sem pedido
+10600,2025-01-25,5,82,Positivação,Sem pedido

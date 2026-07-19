@@ -1,0 +1,401 @@
+﻿id_cliente,cnpj,razao_social,nome_fantasia,segmento,cidade,uf,regiao,data_cadastro,id_vendedor,status,cnpj_limpo,cnpj_valido
+1,03413164752553,Adega Lima Comercio Ltda,Adega Lima,Adega,Fortaleza,CE,Nordeste,2024-07-11,4,Ativo,03413164752553,1
+2,48.350.305/6413-95,Bar Teixeira Comercio Ltda,Bar Teixeira,Bar,Belo Horizonte,MG,Sudeste,2025-05-24,5,Ativo,48350305641395,1
+3,69653287101226,Mercado Nunes Comercio Ltda,Mercado Nunes,Mercado,Goiânia,GO,Centro-Oeste,2025-12-20,5,Ativo,69653287101226,1
+4,8451462704828,Distribuidor Dias Comercio Ltda,Distribuidor Dias,Distribuidor,São Paulo,SP,Sudeste,2026-03-30,3,Ativo,8451462704828,0
+5,57015430391171,Mercado Almeida Comercio Ltda,Mercado Almeida,Mercado,Cuiabá,MT,Centro-Oeste,2026-01-04,5,Ativo,57015430391171,1
+6,34657871331509,Hotel Lima Comercio Ltda,Hotel Lima,Hotel,Fortaleza,CE,Nordeste,2025-11-04,2,Ativo,34657871331509,1
+7,34.738.299/7376-31,Adega Costa Comercio Ltda,Adega Costa,Adega,São Paulo,SP,Sudeste,2025-10-09,4,Ativo,34738299737631,1
+8,51.333.872/6247-31,Restaurante Barbosa Comercio Ltda,Restaurante Barbosa,Restaurante,Brasília,DF,Centro-Oeste,2025-06-17,4,Ativo,51333872624731,1
+9,77360260647468,Bar Gomes Comercio Ltda,Bar Gomes,Bar,Campinas,SP,Sudeste,2025-06-21,5,Ativo,77360260647468,1
+10,09.788.208/1219-13,Distribuidor Pereira Comercio Ltda,Distribuidor Pereira,Distribuidor,São Paulo,SP,Sudeste,2024-06-28,6,Ativo,09788208121913,1
+11,35346247510,Mercado Pereira Comercio Ltda,Mercado Pereira,Mercado,Brasília,DF,Centro-Oeste,2025-01-23,2,Ativo,35346247510,0
+12,78.498.084/1241-18,Adega Oliveira Comercio Ltda,Adega Oliveira,Adega,Belo Horizonte,MG,Sudeste,2024-10-09,5,Inativo,78498084124118,1
+13,16.400.524/2786-80,Hotel Nunes Comercio Ltda,Hotel Nunes,Hotel,Recife,PE,Nordeste,2024-06-22,5,Ativo,16400524278680,1
+14,04505331586,Bar Souza Comercio Ltda,Bar Souza,Bar,Recife,PE,Nordeste,2024-09-08,1,Inativo,04505331586,0
+15,21.607.337/5433-03,Distribuidor Martins Comercio Ltda,Distribuidor Martins,Distribuidor,Cuiabá,MT,Centro-Oeste,2025-01-29,5,Ativo,21607337543303,1
+16,14.294.019/6556-98,Mercado Pereira Comercio Ltda,Mercado Pereira,Mercado,Brasília,DF,Centro-Oeste,2024-05-29,2,Ativo,14294019655698,1
+17,61.595.148/4656-48,Mercado Lima Comercio Ltda,Mercado Lima,Mercado,Cuiabá,MT,Centro-Oeste,2025-05-08,1,Ativo,61595148465648,1
+18,43.699.577/7387-21,Hotel Almeida Comercio Ltda,Hotel Almeida,Hotel,Curitiba,PR,Sul,2025-03-08,8,Ativo,43699577738721,1
+19,00.379.176/9367-63,Bar Lima Comercio Ltda,Bar Lima,Bar,Curitiba,PR,Sul,2024-09-28,8,Ativo,00379176936763,1
+20,83172788957986,Bar Teixeira Comercio Ltda,Bar Teixeira,Bar,Belo Horizonte,MG,Sudeste,2024-06-21,7,Ativo,83172788957986,1
+21,73.471.434/5581-22,Distribuidor Nunes Comercio Ltda,Distribuidor Nunes,Distribuidor,Belo Horizonte,MG,Sudeste,2025-10-16,4,Ativo,73471434558122,1
+22,6909670546688,Restaurante Lima Comercio Ltda,Restaurante Lima,Restaurante,Florianópolis,SC,Sul,2025-07-05,1,Ativo,6909670546688,0
+23,29.806.990/1627-20,Distribuidor Gomes Comercio Ltda,Distribuidor Gomes,Distribuidor,Florianópolis,SC,Sul,2025-08-22,6,Ativo,29806990162720,1
+24,08.053.100/3309-23,Adega Costa Comercio Ltda,Adega Costa,Adega,Florianópolis,SC,Sul,2025-08-25,5,Ativo,08053100330923,1
+25,41904966319314,Mercado Dias Comercio Ltda,Mercado Dias,Mercado,Rio de Janeiro,RJ,Sudeste,2024-10-15,1,Ativo,41904966319314,1
+26,50671657262849,Adega Costa Comercio Ltda,Adega Costa,Adega,Brasília,DF,Centro-Oeste,2025-10-01,5,Ativo,50671657262849,1
+27,37.996.507/5273-54,Restaurante Nunes Comercio Ltda,Restaurante Nunes,Restaurante,Belo Horizonte,MG,Sudeste,2025-08-05,1,Inativo,37996507527354,1
+28,83777014363495,Bar Souza Comercio Ltda,Bar Souza,Bar,Campinas,SP,Sudeste,2025-09-13,8,Ativo,83777014363495,1
+29,13518233749,Adega Nunes Comercio Ltda,Adega Nunes,Adega,Curitiba,PR,Sul,2024-12-23,3,Ativo,13518233749,0
+30,27.109.477/7520-47,Restaurante Oliveira Comercio Ltda,Restaurante Oliveira,Restaurante,São Paulo,SP,Sudeste,2026-04-15,6,Ativo,27109477752047,1
+31,3186999386774,Mercado Oliveira Comercio Ltda,Mercado Oliveira,Mercado,Cuiabá,MT,Centro-Oeste,2024-07-27,4,Ativo,3186999386774,0
+32,12.328.120/6797-40,Bar Nunes Comercio Ltda,Bar Nunes,Bar,Brasília,DF,Centro-Oeste,2026-03-08,5,Inativo,12328120679740,1
+33,18.324.210/2499-47,Distribuidor Lima Comercio Ltda,Distribuidor Lima,Distribuidor,Cuiabá,MT,Centro-Oeste,2025-07-10,5,Ativo,18324210249947,1
+34,59401399049027,Mercado Barbosa Comercio Ltda,Mercado Barbosa,Mercado,Campinas,SP,Sudeste,2025-07-17,2,Inativo,59401399049027,1
+35,55.125.674/6807-15,Hotel Ribeiro Comercio Ltda,Hotel Ribeiro,Hotel,Campinas,SP,Sudeste,2025-06-23,8,Ativo,55125674680715,1
+36,38.597.703/4824-77,Hotel Souza Comercio Ltda,Hotel Souza,Hotel,Recife,PE,Nordeste,2024-06-25,6,Ativo,38597703482477,1
+37,17.127.484/6773-78,Hotel Costa Comercio Ltda,Hotel Costa,Hotel,Recife,PE,Nordeste,2024-12-17,8,Ativo,17127484677378,1
+38,40449972787558,Hotel Pereira Comercio Ltda,Hotel Pereira,Hotel,Cuiabá,MT,Centro-Oeste,2025-10-02,8,Ativo,40449972787558,1
+39,57662702895171,Bar Souza Comercio Ltda,Bar Souza,Bar,Florianópolis,SC,Sul,2024-06-14,5,Ativo,57662702895171,1
+40,61586578091343,Adega Pereira Comercio Ltda,Adega Pereira,Adega,Salvador,BA,Nordeste,2026-01-29,8,Ativo,61586578091343,1
+41,50.455.623/8692-22,Adega Almeida Comercio Ltda,Adega Almeida,Adega,Goiânia,GO,Centro-Oeste,2024-06-17,1,Ativo,50455623869222,1
+42,40748217594647,Distribuidor Nunes Comercio Ltda,Distribuidor Nunes,Distribuidor,Salvador,BA,Nordeste,2025-08-14,2,Ativo,40748217594647,1
+43,64.090.974/3953-39,Adega Oliveira Comercio Ltda,Adega Oliveira,Adega,Fortaleza,CE,Nordeste,2024-05-23,1,Ativo,64090974395339,1
+44,70952145623285,Distribuidor Barbosa Comercio Ltda,Distribuidor Barbosa,Distribuidor,Brasília,DF,Centro-Oeste,2025-03-13,4,Ativo,70952145623285,1
+45,71.236.851/6048-17,Adega Pereira Comercio Ltda,Adega Pereira,Adega,Cuiabá,MT,Centro-Oeste,2024-08-26,5,Ativo,71236851604817,1
+46,98593174612,Bar Vieira Comercio Ltda,Bar Vieira,Bar,Brasília,DF,Centro-Oeste,2024-05-26,3,Ativo,98593174612,0
+47,26.179.640/5377-35,Distribuidor Souza Comercio Ltda,Distribuidor Souza,Distribuidor,Goiânia,GO,Centro-Oeste,2025-12-23,7,Ativo,26179640537735,1
+48,39005329318393,Restaurante Teixeira Comercio Ltda,Restaurante Teixeira,Restaurante,Belo Horizonte,MG,Sudeste,2024-08-02,4,Ativo,39005329318393,1
+49,10205395024026,Bar Nunes Comercio Ltda,Bar Nunes,Bar,Rio de Janeiro,RJ,Sudeste,2024-10-26,3,Ativo,10205395024026,1
+50,84700766177115,Bar Barbosa Comercio Ltda,Bar Barbosa,Bar,Recife,PE,Nordeste,2026-03-06,5,Ativo,84700766177115,1
+51,89.611.836/7365-76,Mercado Oliveira Comercio Ltda,Mercado Oliveira,Mercado,Fortaleza,CE,Nordeste,2025-08-08,2,Ativo,89611836736576,1
+52,1615280988516,Restaurante Costa Comercio Ltda,Restaurante Costa,Restaurante,Salvador,BA,Nordeste,2024-07-27,7,Ativo,1615280988516,0
+53,73158514936899,Mercado Lima Comercio Ltda,Mercado Lima,Mercado,Fortaleza,CE,Nordeste,2024-10-06,1,Ativo,73158514936899,1
+54,50229612018366,Distribuidor Oliveira Comercio Ltda,Distribuidor Oliveira,Distribuidor,Curitiba,PR,Sul,2025-04-13,8,Ativo,50229612018366,1
+55,01.476.797/6438-15,Bar Gomes Comercio Ltda,Bar Gomes,Bar,São Paulo,SP,Sudeste,2026-01-23,6,Ativo,01476797643815,1
+56,34324451076226,Mercado Barbosa Comercio Ltda,Mercado Barbosa,Mercado,Florianópolis,SC,Sul,2024-05-08,2,Ativo,34324451076226,1
+57,71596966416052,Restaurante Souza Comercio Ltda,Restaurante Souza,Restaurante,Goiânia,GO,Centro-Oeste,2024-05-20,1,Ativo,71596966416052,1
+58,16.453.521/8188-35,Hotel Santos Comercio Ltda,Hotel Santos,Hotel,Belo Horizonte,MG,Sudeste,2025-10-19,7,Ativo,16453521818835,1
+59,12779979955271,Mercado Ferreira Comercio Ltda,Mercado Ferreira,Mercado,Rio de Janeiro,RJ,Sudeste,2026-03-03,6,Ativo,12779979955271,1
+60,54119986798079,Hotel Barbosa Comercio Ltda,Hotel Barbosa,Hotel,Salvador,BA,Nordeste,2024-06-28,6,Ativo,54119986798079,1
+61,20377889255466,Distribuidor Costa Comercio Ltda,Distribuidor Costa,Distribuidor,Porto Alegre,RS,Sul,2025-09-29,6,Ativo,20377889255466,1
+62,49251925462914,Distribuidor Santos Comercio Ltda,Distribuidor Santos,Distribuidor,Recife,PE,Nordeste,2025-02-15,1,Inativo,49251925462914,1
+63,68.505.423/5733-22,Mercado Costa Comercio Ltda,Mercado Costa,Mercado,Brasília,DF,Centro-Oeste,2026-02-21,4,Inativo,68505423573322,1
+64,29622292706537,Distribuidor Pereira Comercio Ltda,Distribuidor Pereira,Distribuidor,São Paulo,SP,Sudeste,2026-01-23,1,Inativo,29622292706537,1
+65,97746886239240,Hotel Lima Comercio Ltda,Hotel Lima,Hotel,Cuiabá,MT,Centro-Oeste,2025-05-12,8,Inativo,97746886239240,1
+66,78.261.375/0606-85,Restaurante Gomes Comercio Ltda,Restaurante Gomes,Restaurante,Curitiba,PR,Sul,2025-02-04,5,Ativo,78261375060685,1
+67,04727790104328,Adega Ferreira Comercio Ltda,Adega Ferreira,Adega,Brasília,DF,Centro-Oeste,2024-09-18,4,Ativo,04727790104328,1
+68,17.980.893/2460-95,Distribuidor Teixeira Comercio Ltda,Distribuidor Teixeira,Distribuidor,Florianópolis,SC,Sul,2024-07-04,1,Ativo,17980893246095,1
+69,70.654.051/5319-52,Mercado Almeida Comercio Ltda,Mercado Almeida,Mercado,Recife,PE,Nordeste,2025-06-04,4,Ativo,70654051531952,1
+70,17.043.030/5486-87,Hotel Gomes Comercio Ltda,Hotel Gomes,Hotel,Goiânia,GO,Centro-Oeste,2024-09-16,4,Inativo,17043030548687,1
+71,66.765.277/5841-61,Adega Dias Comercio Ltda,Adega Dias,Adega,Porto Alegre,RS,Sul,2025-05-12,6,Ativo,66765277584161,1
+72,62757059640165,Adega Teixeira Comercio Ltda,Adega Teixeira,Adega,Curitiba,PR,Sul,2026-01-08,6,Ativo,62757059640165,1
+73,35.569.092/7557-19,Restaurante Ferreira Comercio Ltda,Restaurante Ferreira,Restaurante,Salvador,BA,Nordeste,2024-07-08,8,Ativo,35569092755719,1
+74,1447394731217,Hotel Santos Comercio Ltda,Hotel Santos,Hotel,Rio de Janeiro,RJ,Sudeste,2025-11-27,5,Ativo,1447394731217,0
+75,22.583.132/3705-89,Restaurante Oliveira Comercio Ltda,Restaurante Oliveira,Restaurante,Goiânia,GO,Centro-Oeste,2025-03-04,1,Ativo,22583132370589,1
+76,66.912.517/7852-89,Distribuidor Vieira Comercio Ltda,Distribuidor Vieira,Distribuidor,Goiânia,GO,Centro-Oeste,2025-10-21,6,Ativo,66912517785289,1
+77,53.584.143/8424-98,Adega Gomes Comercio Ltda,Adega Gomes,Adega,Rio de Janeiro,RJ,Sudeste,2024-10-13,6,Ativo,53584143842498,1
+78,10.943.969/0784-47,Adega Barbosa Comercio Ltda,Adega Barbosa,Adega,Fortaleza,CE,Nordeste,2024-05-30,5,Ativo,10943969078447,1
+79,59255562588153,Hotel Teixeira Comercio Ltda,Hotel Teixeira,Hotel,Florianópolis,SC,Sul,2024-11-25,6,Ativo,59255562588153,1
+80,59532787747016,Hotel Martins Comercio Ltda,Hotel Martins,Hotel,Fortaleza,CE,Nordeste,2024-10-11,5,Ativo,59532787747016,1
+81,80.162.456/5060-98,Distribuidor Vieira Comercio Ltda,Distribuidor Vieira,Distribuidor,Brasília,DF,Centro-Oeste,2025-02-17,5,Ativo,80162456506098,1
+82,16.558.523/9868-00,Distribuidor Dias Comercio Ltda,Distribuidor Dias,Distribuidor,Fortaleza,CE,Nordeste,2024-09-09,5,Inativo,16558523986800,1
+83,69.495.888/7947-05,Adega Pereira Comercio Ltda,Adega Pereira,Adega,Rio de Janeiro,RJ,Sudeste,2024-10-14,1,Inativo,69495888794705,1
+84,99309728962,Restaurante Vieira Comercio Ltda,Restaurante Vieira,Restaurante,Brasília,DF,Centro-Oeste,2025-01-27,1,Ativo,99309728962,0
+85,28.385.786/5278-58,Mercado Vieira Comercio Ltda,Mercado Vieira,Mercado,Recife,PE,Nordeste,2024-07-03,1,Ativo,28385786527858,1
+86,43443757584419,Bar Nunes Comercio Ltda,Bar Nunes,Bar,Belo Horizonte,MG,Sudeste,2025-11-23,5,Ativo,43443757584419,1
+87,57.473.384/8421-99,Restaurante Oliveira Comercio Ltda,Restaurante Oliveira,Restaurante,Curitiba,PR,Sul,2024-07-20,4,Ativo,57473384842199,1
+88,20.826.773/4540-19,Distribuidor Vieira Comercio Ltda,Distribuidor Vieira,Distribuidor,Porto Alegre,RS,Sul,2024-08-11,5,Ativo,20826773454019,1
+89,24004991547,Restaurante Santos Comercio Ltda,Restaurante Santos,Restaurante,Rio de Janeiro,RJ,Sudeste,2025-09-20,8,Ativo,24004991547,0
+90,05.493.296/6851-61,Distribuidor Nunes Comercio Ltda,Distribuidor Nunes,Distribuidor,Salvador,BA,Nordeste,2024-11-07,3,Ativo,05493296685161,1
+91,99045301742684,Adega Pereira Comercio Ltda,Adega Pereira,Adega,Cuiabá,MT,Centro-Oeste,2025-03-06,5,Inativo,99045301742684,1
+92,56878339187,Bar Teixeira Comercio Ltda,Bar Teixeira,Bar,Salvador,BA,Nordeste,2026-01-11,6,Ativo,56878339187,0
+93,39718707286790,Mercado Teixeira Comercio Ltda,Mercado Teixeira,Mercado,Porto Alegre,RS,Sul,2024-08-28,3,Ativo,39718707286790,1
+94,6518017046226,Mercado Costa Comercio Ltda,Mercado Costa,Mercado,Belo Horizonte,MG,Sudeste,2024-06-16,1,Inativo,6518017046226,0
+95,28682300478686,Bar Ribeiro Comercio Ltda,Bar Ribeiro,Bar,Recife,PE,Nordeste,2024-08-30,3,Ativo,28682300478686,1
+96,03.311.907/9030-67,Restaurante Souza Comercio Ltda,Restaurante Souza,Restaurante,Campinas,SP,Sudeste,2026-01-20,2,Ativo,03311907903067,1
+97,95342836440892,Mercado Pereira Comercio Ltda,Mercado Pereira,Mercado,Goiânia,GO,Centro-Oeste,2025-12-13,8,Ativo,95342836440892,1
+98,66246287334270,Mercado Pereira Comercio Ltda,Mercado Pereira,Mercado,Cuiabá,MT,Centro-Oeste,2026-04-14,7,Ativo,66246287334270,1
+99,18304699013983,Restaurante Teixeira Comercio Ltda,Restaurante Teixeira,Restaurante,Brasília,DF,Centro-Oeste,2025-05-15,5,Inativo,18304699013983,1
+100,93638546785445,Restaurante Vieira Comercio Ltda,Restaurante Vieira,Restaurante,Goiânia,GO,Centro-Oeste,2025-01-04,8,Ativo,93638546785445,1
+101,09.320.489/9642-35,Adega Pereira Comercio Ltda,Adega Pereira,Adega,Belo Horizonte,MG,Sudeste,2025-06-28,7,Ativo,09320489964235,1
+102,25.228.728/0801-00,Hotel Vieira Comercio Ltda,Hotel Vieira,Hotel,Cuiabá,MT,Centro-Oeste,2025-08-15,2,Ativo,25228728080100,1
+103,70088600848408,Restaurante Vieira Comercio Ltda,Restaurante Vieira,Restaurante,Porto Alegre,RS,Sul,2026-03-07,8,Ativo,70088600848408,1
+104,84546156793341,Bar Lima Comercio Ltda,Bar Lima,Bar,Rio de Janeiro,RJ,Sudeste,2026-01-25,5,Ativo,84546156793341,1
+105,21.765.918/0339-74,Distribuidor Almeida Comercio Ltda,Distribuidor Almeida,Distribuidor,São Paulo,SP,Sudeste,2026-04-20,7,Ativo,21765918033974,1
+106,26142939685621,Restaurante Lima Comercio Ltda,Restaurante Lima,Restaurante,Porto Alegre,RS,Sul,2025-12-23,8,Ativo,26142939685621,1
+107,04.773.586/6296-19,Mercado Santos Comercio Ltda,Mercado Santos,Mercado,Cuiabá,MT,Centro-Oeste,2025-03-31,4,Inativo,04773586629619,1
+108,51104754121267,Distribuidor Santos Comercio Ltda,Distribuidor Santos,Distribuidor,Rio de Janeiro,RJ,Sudeste,2025-03-21,1,Ativo,51104754121267,1
+109,46.618.398/2622-44,Adega Santos Comercio Ltda,Adega Santos,Adega,Cuiabá,MT,Centro-Oeste,2024-05-13,3,Ativo,46618398262244,1
+110,79.937.124/0659-65,Adega Martins Comercio Ltda,Adega Martins,Adega,Porto Alegre,RS,Sul,2026-01-31,5,Ativo,79937124065965,1
+111,52654793564,Distribuidor Lima Comercio Ltda,Distribuidor Lima,Distribuidor,Fortaleza,CE,Nordeste,2025-09-03,7,Inativo,52654793564,0
+112,41672434266179,Distribuidor Lima Comercio Ltda,Distribuidor Lima,Distribuidor,Salvador,BA,Nordeste,2025-07-23,7,Ativo,41672434266179,1
+113,35290965610143,Adega Costa Comercio Ltda,Adega Costa,Adega,Cuiabá,MT,Centro-Oeste,2024-08-20,1,Ativo,35290965610143,1
+114,07146112545738,Distribuidor Ferreira Comercio Ltda,Distribuidor Ferreira,Distribuidor,Cuiabá,MT,Centro-Oeste,2025-04-19,5,Ativo,07146112545738,1
+115,51238282586736,Distribuidor Dias Comercio Ltda,Distribuidor Dias,Distribuidor,Cuiabá,MT,Centro-Oeste,2024-05-24,5,Inativo,51238282586736,1
+116,03.341.918/2553-71,Mercado Souza Comercio Ltda,Mercado Souza,Mercado,Salvador,BA,Nordeste,2025-06-03,3,Ativo,03341918255371,1
+117,79.249.912/5134-12,Restaurante Ribeiro Comercio Ltda,Restaurante Ribeiro,Restaurante,Fortaleza,CE,Nordeste,2025-04-26,1,Ativo,79249912513412,1
+118,27422579050723,Distribuidor Gomes Comercio Ltda,Distribuidor Gomes,Distribuidor,Salvador,BA,Nordeste,2025-11-20,4,Ativo,27422579050723,1
+119,90340438427978,Hotel Gomes Comercio Ltda,Hotel Gomes,Hotel,Salvador,BA,Nordeste,2024-07-24,8,Ativo,90340438427978,1
+120,36134074517133,Restaurante Teixeira Comercio Ltda,Restaurante Teixeira,Restaurante,Cuiabá,MT,Centro-Oeste,2025-11-11,4,Ativo,36134074517133,1
+121,95.849.825/4494-81,Bar Lima Comercio Ltda,Bar Lima,Bar,Rio de Janeiro,RJ,Sudeste,2024-06-30,5,Ativo,95849825449481,1
+122,53672946671168,Bar Martins Comercio Ltda,Bar Martins,Bar,Goiânia,GO,Centro-Oeste,2024-09-27,6,Ativo,53672946671168,1
+123,51.863.637/4545-89,Distribuidor Costa Comercio Ltda,Distribuidor Costa,Distribuidor,Cuiabá,MT,Centro-Oeste,2025-08-13,4,Ativo,51863637454589,1
+124,27.706.324/2415-41,Hotel Almeida Comercio Ltda,Hotel Almeida,Hotel,Brasília,DF,Centro-Oeste,2024-09-05,8,Ativo,27706324241541,1
+125,1037129387005,Hotel Costa Comercio Ltda,Hotel Costa,Hotel,Belo Horizonte,MG,Sudeste,2026-04-21,8,Inativo,1037129387005,0
+126,26221890927532,Adega Ribeiro Comercio Ltda,Adega Ribeiro,Adega,Campinas,SP,Sudeste,2025-03-03,3,Ativo,26221890927532,1
+127,65.234.138/9994-04,Distribuidor Santos Comercio Ltda,Distribuidor Santos,Distribuidor,Fortaleza,CE,Nordeste,2025-04-25,5,Inativo,65234138999404,1
+128,13791805526965,Bar Vieira Comercio Ltda,Bar Vieira,Bar,Cuiabá,MT,Centro-Oeste,2025-05-31,4,Ativo,13791805526965,1
+129,06.848.666/1889-24,Adega Lima Comercio Ltda,Adega Lima,Adega,São Paulo,SP,Sudeste,2024-06-10,3,Ativo,06848666188924,1
+130,63.031.617/9904-21,Distribuidor Costa Comercio Ltda,Distribuidor Costa,Distribuidor,Fortaleza,CE,Nordeste,2025-03-14,1,Ativo,63031617990421,1
+131,24105648149177,Adega Gomes Comercio Ltda,Adega Gomes,Adega,Goiânia,GO,Centro-Oeste,2025-05-16,5,Ativo,24105648149177,1
+132,80.003.075/6220-86,Distribuidor Dias Comercio Ltda,Distribuidor Dias,Distribuidor,Fortaleza,CE,Nordeste,2024-12-20,5,Ativo,80003075622086,1
+133,38.061.744/5187-05,Mercado Barbosa Comercio Ltda,Mercado Barbosa,Mercado,Campinas,SP,Sudeste,2024-10-31,1,Ativo,38061744518705,1
+134,0603850506413,Bar Martins Comercio Ltda,Bar Martins,Bar,Salvador,BA,Nordeste,2024-10-02,3,Ativo,0603850506413,0
+135,57.191.826/1990-62,Mercado Souza Comercio Ltda,Mercado Souza,Mercado,Belo Horizonte,MG,Sudeste,2026-04-18,8,Ativo,57191826199062,1
+136,13.291.212/7756-18,Hotel Nunes Comercio Ltda,Hotel Nunes,Hotel,Porto Alegre,RS,Sul,2024-12-26,3,Ativo,13291212775618,1
+137,90.352.135/6804-42,Distribuidor Oliveira Comercio Ltda,Distribuidor Oliveira,Distribuidor,Cuiabá,MT,Centro-Oeste,2026-04-14,2,Ativo,90352135680442,1
+138,0323651994101,Bar Dias Comercio Ltda,Bar Dias,Bar,Cuiabá,MT,Centro-Oeste,2024-05-13,5,Ativo,0323651994101,0
+139,66.706.625/3244-72,Restaurante Gomes Comercio Ltda,Restaurante Gomes,Restaurante,Salvador,BA,Nordeste,2025-12-09,8,Ativo,66706625324472,1
+140,26383806578759,Restaurante Nunes Comercio Ltda,Restaurante Nunes,Restaurante,São Paulo,SP,Sudeste,2025-05-28,3,Ativo,26383806578759,1
+141,85.932.133/4803-96,Adega Barbosa Comercio Ltda,Adega Barbosa,Adega,Cuiabá,MT,Centro-Oeste,2025-08-27,6,Ativo,85932133480396,1
+142,59.929.378/4270-10,Adega Almeida Comercio Ltda,Adega Almeida,Adega,Goiânia,GO,Centro-Oeste,2026-04-21,6,Ativo,59929378427010,1
+143,00.292.185/1569-15,Adega Gomes Comercio Ltda,Adega Gomes,Adega,Rio de Janeiro,RJ,Sudeste,2025-03-28,3,Inativo,00292185156915,1
+144,95.392.644/2209-69,Adega Gomes Comercio Ltda,Adega Gomes,Adega,Brasília,DF,Centro-Oeste,2025-11-27,6,Ativo,95392644220969,1
+145,35521570433154,Bar Pereira Comercio Ltda,Bar Pereira,Bar,Salvador,BA,Nordeste,2024-07-19,5,Ativo,35521570433154,1
+146,86179327104,Hotel Santos Comercio Ltda,Hotel Santos,Hotel,Florianópolis,SC,Sul,2025-04-25,5,Inativo,86179327104,0
+147,62962015336884,Adega Vieira Comercio Ltda,Adega Vieira,Adega,Campinas,SP,Sudeste,2024-06-01,5,Ativo,62962015336884,1
+148,14973103241714,Adega Almeida Comercio Ltda,Adega Almeida,Adega,São Paulo,SP,Sudeste,2025-07-12,5,Ativo,14973103241714,1
+149,70477434902115,Hotel Ribeiro Comercio Ltda,Hotel Ribeiro,Hotel,Porto Alegre,RS,Sul,2024-11-08,1,Ativo,70477434902115,1
+150,37.416.089/8992-17,Hotel Vieira Comercio Ltda,Hotel Vieira,Hotel,Recife,PE,Nordeste,2025-12-08,7,Ativo,37416089899217,1
+151,29451168685,Hotel Lima Comercio Ltda,Hotel Lima,Hotel,Brasília,DF,Centro-Oeste,2026-02-02,4,Ativo,29451168685,0
+152,91.485.646/7997-02,Mercado Dias Comercio Ltda,Mercado Dias,Mercado,Rio de Janeiro,RJ,Sudeste,2024-08-17,2,Inativo,91485646799702,1
+153,74505444713247,Distribuidor Martins Comercio Ltda,Distribuidor Martins,Distribuidor,Porto Alegre,RS,Sul,2024-06-20,1,Ativo,74505444713247,1
+154,50821486289,Distribuidor Vieira Comercio Ltda,Distribuidor Vieira,Distribuidor,Florianópolis,SC,Sul,2025-10-11,5,Inativo,50821486289,0
+155,61.035.797/2798-55,Adega Teixeira Comercio Ltda,Adega Teixeira,Adega,Curitiba,PR,Sul,2025-09-30,6,Ativo,61035797279855,1
+156,33468007229034,Mercado Lima Comercio Ltda,Mercado Lima,Mercado,Rio de Janeiro,RJ,Sudeste,2024-12-13,1,Inativo,33468007229034,1
+157,74.896.910/8589-94,Hotel Nunes Comercio Ltda,Hotel Nunes,Hotel,Porto Alegre,RS,Sul,2024-12-10,5,Inativo,74896910858994,1
+158,28.309.652/0744-66,Distribuidor Oliveira Comercio Ltda,Distribuidor Oliveira,Distribuidor,Curitiba,PR,Sul,2024-11-09,3,Inativo,28309652074466,1
+159,58428241724825,Distribuidor Vieira Comercio Ltda,Distribuidor Vieira,Distribuidor,Belo Horizonte,MG,Sudeste,2026-03-19,6,Inativo,58428241724825,1
+160,17.099.917/3816-84,Adega Oliveira Comercio Ltda,Adega Oliveira,Adega,Porto Alegre,RS,Sul,2025-08-18,2,Inativo,17099917381684,1
+161,17525007432927,Bar Pereira Comercio Ltda,Bar Pereira,Bar,Salvador,BA,Nordeste,2024-11-01,6,Ativo,17525007432927,1
+162,83.505.830/0335-42,Hotel Almeida Comercio Ltda,Hotel Almeida,Hotel,Salvador,BA,Nordeste,2024-06-08,5,Inativo,83505830033542,1
+163,25753260332309,Distribuidor Pereira Comercio Ltda,Distribuidor Pereira,Distribuidor,Salvador,BA,Nordeste,2025-07-19,8,Ativo,25753260332309,1
+164,01001676184723,Mercado Barbosa Comercio Ltda,Mercado Barbosa,Mercado,Cuiabá,MT,Centro-Oeste,2025-12-30,2,Ativo,01001676184723,1
+165,18.914.117/3934-83,Distribuidor Ferreira Comercio Ltda,Distribuidor Ferreira,Distribuidor,Fortaleza,CE,Nordeste,2025-07-03,4,Ativo,18914117393483,1
+166,01.197.218/1143-74,Adega Martins Comercio Ltda,Adega Martins,Adega,Salvador,BA,Nordeste,2024-05-03,1,Ativo,01197218114374,1
+167,10.022.557/9415-52,Adega Souza Comercio Ltda,Adega Souza,Adega,Brasília,DF,Centro-Oeste,2024-08-27,8,Ativo,10022557941552,1
+168,20.216.979/7296-59,Distribuidor Gomes Comercio Ltda,Distribuidor Gomes,Distribuidor,Florianópolis,SC,Sul,2024-08-24,8,Inativo,20216979729659,1
+169,14508993588916,Hotel Teixeira Comercio Ltda,Hotel Teixeira,Hotel,Campinas,SP,Sudeste,2024-06-17,3,Inativo,14508993588916,1
+170,28772175354083,Mercado Barbosa Comercio Ltda,Mercado Barbosa,Mercado,Recife,PE,Nordeste,2024-05-12,6,Ativo,28772175354083,1
+171,17016608801994,Hotel Teixeira Comercio Ltda,Hotel Teixeira,Hotel,Campinas,SP,Sudeste,2025-03-20,7,Ativo,17016608801994,1
+172,99.757.113/0554-88,Hotel Pereira Comercio Ltda,Hotel Pereira,Hotel,Belo Horizonte,MG,Sudeste,2025-11-25,5,Ativo,99757113055488,1
+173,33163735160917,Restaurante Nunes Comercio Ltda,Restaurante Nunes,Restaurante,Florianópolis,SC,Sul,2026-01-16,5,Ativo,33163735160917,1
+174,29.221.699/5866-93,Hotel Vieira Comercio Ltda,Hotel Vieira,Hotel,Recife,PE,Nordeste,2025-10-03,3,Ativo,29221699586693,1
+175,85833394522885,Distribuidor Oliveira Comercio Ltda,Distribuidor Oliveira,Distribuidor,Goiânia,GO,Centro-Oeste,2026-04-19,1,Inativo,85833394522885,1
+176,08106200342442,Distribuidor Oliveira Comercio Ltda,Distribuidor Oliveira,Distribuidor,Brasília,DF,Centro-Oeste,2025-07-07,8,Inativo,08106200342442,1
+177,86.384.066/6580-04,Mercado Martins Comercio Ltda,Mercado Martins,Mercado,Campinas,SP,Sudeste,2026-02-22,8,Ativo,86384066658004,1
+178,89.334.721/2281-60,Distribuidor Ribeiro Comercio Ltda,Distribuidor Ribeiro,Distribuidor,Goiânia,GO,Centro-Oeste,2025-12-24,5,Ativo,89334721228160,1
+179,59094798515832,Bar Barbosa Comercio Ltda,Bar Barbosa,Bar,Goiânia,GO,Centro-Oeste,2024-10-05,4,Ativo,59094798515832,1
+180,54.398.780/1573-99,Distribuidor Pereira Comercio Ltda,Distribuidor Pereira,Distribuidor,Belo Horizonte,MG,Sudeste,2025-04-05,4,Ativo,54398780157399,1
+181,85887704358112,Mercado Oliveira Comercio Ltda,Mercado Oliveira,Mercado,Curitiba,PR,Sul,2024-05-26,6,Ativo,85887704358112,1
+182,86.120.750/1102-48,Hotel Dias Comercio Ltda,Hotel Dias,Hotel,Brasília,DF,Centro-Oeste,2024-11-27,8,Ativo,86120750110248,1
+183,18.091.901/5814-49,Restaurante Santos Comercio Ltda,Restaurante Santos,Restaurante,Porto Alegre,RS,Sul,2026-03-21,8,Ativo,18091901581449,1
+184,84.245.088/2100-99,Bar Ferreira Comercio Ltda,Bar Ferreira,Bar,Recife,PE,Nordeste,2025-06-05,6,Ativo,84245088210099,1
+185,23943129087814,Hotel Ferreira Comercio Ltda,Hotel Ferreira,Hotel,Belo Horizonte,MG,Sudeste,2024-10-12,6,Ativo,23943129087814,1
+186,49.135.775/9492-99,Distribuidor Martins Comercio Ltda,Distribuidor Martins,Distribuidor,Brasília,DF,Centro-Oeste,2024-08-11,1,Ativo,49135775949299,1
+187,52577754781291,Distribuidor Souza Comercio Ltda,Distribuidor Souza,Distribuidor,Goiânia,GO,Centro-Oeste,2025-02-08,2,Inativo,52577754781291,1
+188,80.996.930/8488-72,Distribuidor Costa Comercio Ltda,Distribuidor Costa,Distribuidor,Campinas,SP,Sudeste,2024-05-20,8,Ativo,80996930848872,1
+189,80392827229,Restaurante Santos Comercio Ltda,Restaurante Santos,Restaurante,Recife,PE,Nordeste,2025-05-08,5,Ativo,80392827229,0
+190,77005184498926,Mercado Ribeiro Comercio Ltda,Mercado Ribeiro,Mercado,Belo Horizonte,MG,Sudeste,2025-06-02,1,Ativo,77005184498926,1
+191,57.790.827/2318-43,Mercado Santos Comercio Ltda,Mercado Santos,Mercado,Belo Horizonte,MG,Sudeste,2025-04-27,1,Ativo,57790827231843,1
+192,77392603029922,Distribuidor Dias Comercio Ltda,Distribuidor Dias,Distribuidor,Porto Alegre,RS,Sul,2025-09-06,6,Ativo,77392603029922,1
+193,41379772369292,Mercado Almeida Comercio Ltda,Mercado Almeida,Mercado,Florianópolis,SC,Sul,2026-03-09,1,Ativo,41379772369292,1
+194,21.038.862/9127-99,Bar Santos Comercio Ltda,Bar Santos,Bar,Campinas,SP,Sudeste,2025-05-30,2,Ativo,21038862912799,1
+195,68.650.863/7659-91,Mercado Almeida Comercio Ltda,Mercado Almeida,Mercado,Fortaleza,CE,Nordeste,2026-03-26,5,Ativo,68650863765991,1
+196,00.981.806/3565-12,Hotel Nunes Comercio Ltda,Hotel Nunes,Hotel,Recife,PE,Nordeste,2024-11-10,6,Ativo,00981806356512,1
+197,88725887449562,Hotel Lima Comercio Ltda,Hotel Lima,Hotel,Brasília,DF,Centro-Oeste,2025-06-28,6,Ativo,88725887449562,1
+198,90.260.127/9611-43,Hotel Pereira Comercio Ltda,Hotel Pereira,Hotel,Recife,PE,Nordeste,2025-11-15,3,Ativo,90260127961143,1
+199,77038430988392,Distribuidor Barbosa Comercio Ltda,Distribuidor Barbosa,Distribuidor,Curitiba,PR,Sul,2024-10-27,6,Ativo,77038430988392,1
+200,93801184895543,Adega Santos Comercio Ltda,Adega Santos,Adega,Florianópolis,SC,Sul,2025-06-20,3,Ativo,93801184895543,1
+201,4518489476973,Mercado Costa Comercio Ltda,Mercado Costa,Mercado,Campinas,SP,Sudeste,2025-09-28,4,Ativo,4518489476973,0
+202,35658804341651,Distribuidor Martins Comercio Ltda,Distribuidor Martins,Distribuidor,Florianópolis,SC,Sul,2026-03-25,6,Ativo,35658804341651,1
+203,33343333952111,Distribuidor Lima Comercio Ltda,Distribuidor Lima,Distribuidor,Goiânia,GO,Centro-Oeste,2025-09-23,6,Ativo,33343333952111,1
+204,94728463920,Adega Pereira Comercio Ltda,Adega Pereira,Adega,Salvador,BA,Nordeste,2025-09-17,7,Inativo,94728463920,0
+205,00.369.155/9428-43,Mercado Teixeira Comercio Ltda,Mercado Teixeira,Mercado,Goiânia,GO,Centro-Oeste,2025-03-20,6,Ativo,00369155942843,1
+206,47.292.931/4386-63,Adega Ribeiro Comercio Ltda,Adega Ribeiro,Adega,Cuiabá,MT,Centro-Oeste,2025-06-15,5,Ativo,47292931438663,1
+207,44890612034717,Mercado Pereira Comercio Ltda,Mercado Pereira,Mercado,Brasília,DF,Centro-Oeste,2025-09-11,1,Ativo,44890612034717,1
+208,93998245587716,Restaurante Ribeiro Comercio Ltda,Restaurante Ribeiro,Restaurante,Florianópolis,SC,Sul,2026-03-27,5,Inativo,93998245587716,1
+209,12535544964759,Distribuidor Santos Comercio Ltda,Distribuidor Santos,Distribuidor,Florianópolis,SC,Sul,2024-07-13,3,Ativo,12535544964759,1
+210,26111780068114,Distribuidor Costa Comercio Ltda,Distribuidor Costa,Distribuidor,Curitiba,PR,Sul,2024-12-02,3,Inativo,26111780068114,1
+211,82.005.577/8487-28,Distribuidor Ferreira Comercio Ltda,Distribuidor Ferreira,Distribuidor,Salvador,BA,Nordeste,2024-09-12,8,Ativo,82005577848728,1
+212,78317456424008,Mercado Oliveira Comercio Ltda,Mercado Oliveira,Mercado,Brasília,DF,Centro-Oeste,2025-04-21,5,Inativo,78317456424008,1
+213,64930853686632,Hotel Oliveira Comercio Ltda,Hotel Oliveira,Hotel,Cuiabá,MT,Centro-Oeste,2024-05-10,8,Ativo,64930853686632,1
+214,84631224179749,Mercado Nunes Comercio Ltda,Mercado Nunes,Mercado,Recife,PE,Nordeste,2025-02-16,5,Inativo,84631224179749,1
+215,03.120.735/6475-70,Adega Ferreira Comercio Ltda,Adega Ferreira,Adega,Curitiba,PR,Sul,2025-07-23,6,Ativo,03120735647570,1
+216,60.136.730/3718-37,Bar Lima Comercio Ltda,Bar Lima,Bar,Salvador,BA,Nordeste,2025-01-12,5,Ativo,60136730371837,1
+217,74.350.313/6502-49,Mercado Dias Comercio Ltda,Mercado Dias,Mercado,Recife,PE,Nordeste,2025-01-15,5,Ativo,74350313650249,1
+218,32.719.500/5281-27,Bar Ribeiro Comercio Ltda,Bar Ribeiro,Bar,Fortaleza,CE,Nordeste,2024-07-31,5,Ativo,32719500528127,1
+219,24.077.848/7392-85,Restaurante Santos Comercio Ltda,Restaurante Santos,Restaurante,Belo Horizonte,MG,Sudeste,2025-05-02,2,Ativo,24077848739285,1
+220,48570862095935,Bar Teixeira Comercio Ltda,Bar Teixeira,Bar,Recife,PE,Nordeste,2025-02-27,6,Ativo,48570862095935,1
+221,65.118.102/2031-73,Bar Oliveira Comercio Ltda,Bar Oliveira,Bar,Recife,PE,Nordeste,2025-03-27,3,Ativo,65118102203173,1
+222,91.037.170/5865-09,Restaurante Ribeiro Comercio Ltda,Restaurante Ribeiro,Restaurante,Curitiba,PR,Sul,2024-12-13,1,Inativo,91037170586509,1
+223,63383928861957,Restaurante Martins Comercio Ltda,Restaurante Martins,Restaurante,Campinas,SP,Sudeste,2025-10-27,6,Ativo,63383928861957,1
+224,5855665939836,Bar Teixeira Comercio Ltda,Bar Teixeira,Bar,Brasília,DF,Centro-Oeste,2025-04-26,2,Ativo,5855665939836,0
+225,24.043.350/4888-99,Mercado Almeida Comercio Ltda,Mercado Almeida,Mercado,Curitiba,PR,Sul,2025-10-13,8,Ativo,24043350488899,1
+226,96931572791940,Adega Oliveira Comercio Ltda,Adega Oliveira,Adega,Belo Horizonte,MG,Sudeste,2024-08-03,8,Ativo,96931572791940,1
+227,90.604.805/8925-83,Hotel Dias Comercio Ltda,Hotel Dias,Hotel,Florianópolis,SC,Sul,2024-12-19,8,Ativo,90604805892583,1
+228,62.251.790/8641-68,Bar Souza Comercio Ltda,Bar Souza,Bar,Campinas,SP,Sudeste,2025-02-21,5,Ativo,62251790864168,1
+229,14659116655355,Bar Martins Comercio Ltda,Bar Martins,Bar,Fortaleza,CE,Nordeste,2025-01-04,1,Inativo,14659116655355,1
+230,03352110392405,Mercado Ferreira Comercio Ltda,Mercado Ferreira,Mercado,Salvador,BA,Nordeste,2025-07-26,8,Ativo,03352110392405,1
+231,79.206.980/4204-39,Mercado Nunes Comercio Ltda,Mercado Nunes,Mercado,Belo Horizonte,MG,Sudeste,2025-11-13,5,Ativo,79206980420439,1
+232,46368157981238,Adega Dias Comercio Ltda,Adega Dias,Adega,Brasília,DF,Centro-Oeste,2024-05-20,8,Ativo,46368157981238,1
+233,55.543.840/4608-43,Distribuidor Gomes Comercio Ltda,Distribuidor Gomes,Distribuidor,Florianópolis,SC,Sul,2024-05-19,8,Inativo,55543840460843,1
+234,39264957823298,Distribuidor Martins Comercio Ltda,Distribuidor Martins,Distribuidor,Fortaleza,CE,Nordeste,2025-07-02,7,Inativo,39264957823298,1
+235,18.812.520/5664-74,Bar Gomes Comercio Ltda,Bar Gomes,Bar,Florianópolis,SC,Sul,2025-03-22,4,Ativo,18812520566474,1
+236,33051728975267,Mercado Martins Comercio Ltda,Mercado Martins,Mercado,Fortaleza,CE,Nordeste,2026-01-01,5,Inativo,33051728975267,1
+237,12.797.573/6609-65,Bar Lima Comercio Ltda,Bar Lima,Bar,Florianópolis,SC,Sul,2024-11-26,7,Ativo,12797573660965,1
+238,70.388.608/6803-47,Mercado Dias Comercio Ltda,Mercado Dias,Mercado,São Paulo,SP,Sudeste,2025-08-06,4,Ativo,70388608680347,1
+239,71812982665702,Distribuidor Ferreira Comercio Ltda,Distribuidor Ferreira,Distribuidor,São Paulo,SP,Sudeste,2025-08-18,2,Ativo,71812982665702,1
+240,11751868926860,Distribuidor Gomes Comercio Ltda,Distribuidor Gomes,Distribuidor,Brasília,DF,Centro-Oeste,2024-09-04,5,Inativo,11751868926860,1
+241,44742123094077,Distribuidor Barbosa Comercio Ltda,Distribuidor Barbosa,Distribuidor,Rio de Janeiro,RJ,Sudeste,2025-07-04,8,Ativo,44742123094077,1
+242,99.038.498/3022-05,Hotel Teixeira Comercio Ltda,Hotel Teixeira,Hotel,Salvador,BA,Nordeste,2024-07-21,6,Inativo,99038498302205,1
+243,24.999.827/9501-45,Restaurante Souza Comercio Ltda,Restaurante Souza,Restaurante,São Paulo,SP,Sudeste,2024-10-30,5,Ativo,24999827950145,1
+244,86.833.901/9817-94,Restaurante Nunes Comercio Ltda,Restaurante Nunes,Restaurante,Rio de Janeiro,RJ,Sudeste,2025-04-03,1,Inativo,86833901981794,1
+245,7729343010713,Mercado Vieira Comercio Ltda,Mercado Vieira,Mercado,Fortaleza,CE,Nordeste,2025-10-15,5,Ativo,7729343010713,0
+246,44.885.015/5699-02,Adega Nunes Comercio Ltda,Adega Nunes,Adega,Goiânia,GO,Centro-Oeste,2024-07-09,8,Ativo,44885015569902,1
+247,78576084958803,Hotel Ferreira Comercio Ltda,Hotel Ferreira,Hotel,Rio de Janeiro,RJ,Sudeste,2026-02-02,2,Ativo,78576084958803,1
+248,82996291450461,Adega Santos Comercio Ltda,Adega Santos,Adega,São Paulo,SP,Sudeste,2026-02-01,5,Ativo,82996291450461,1
+249,17807823578452,Adega Barbosa Comercio Ltda,Adega Barbosa,Adega,Campinas,SP,Sudeste,2024-11-23,8,Ativo,17807823578452,1
+250,10409157018409,Hotel Santos Comercio Ltda,Hotel Santos,Hotel,São Paulo,SP,Sudeste,2025-10-17,6,Ativo,10409157018409,1
+251,22.410.988/1385-85,Hotel Dias Comercio Ltda,Hotel Dias,Hotel,Cuiabá,MT,Centro-Oeste,2025-02-04,6,Ativo,22410988138585,1
+252,20701601662997,Mercado Teixeira Comercio Ltda,Mercado Teixeira,Mercado,Porto Alegre,RS,Sul,2024-06-21,6,Ativo,20701601662997,1
+253,71747733294562,Hotel Ferreira Comercio Ltda,Hotel Ferreira,Hotel,Cuiabá,MT,Centro-Oeste,2024-08-04,4,Ativo,71747733294562,1
+254,72459928161581,Restaurante Ribeiro Comercio Ltda,Restaurante Ribeiro,Restaurante,Salvador,BA,Nordeste,2025-09-03,4,Ativo,72459928161581,1
+255,39669583219719,Hotel Costa Comercio Ltda,Hotel Costa,Hotel,Salvador,BA,Nordeste,2025-04-14,7,Ativo,39669583219719,1
+256,70132902278469,Restaurante Santos Comercio Ltda,Restaurante Santos,Restaurante,Fortaleza,CE,Nordeste,2025-04-01,7,Ativo,70132902278469,1
+257,90.986.240/5800-85,Hotel Ribeiro Comercio Ltda,Hotel Ribeiro,Hotel,Curitiba,PR,Sul,2024-07-31,8,Ativo,90986240580085,1
+258,68.327.238/6562-42,Hotel Santos Comercio Ltda,Hotel Santos,Hotel,Goiânia,GO,Centro-Oeste,2025-05-26,8,Ativo,68327238656242,1
+259,67.969.278/6876-53,Restaurante Ferreira Comercio Ltda,Restaurante Ferreira,Restaurante,Rio de Janeiro,RJ,Sudeste,2026-02-17,5,Ativo,67969278687653,1
+260,09751971284781,Mercado Ribeiro Comercio Ltda,Mercado Ribeiro,Mercado,Florianópolis,SC,Sul,2024-06-04,5,Ativo,09751971284781,1
+261,05.807.787/9565-44,Distribuidor Oliveira Comercio Ltda,Distribuidor Oliveira,Distribuidor,Brasília,DF,Centro-Oeste,2026-01-18,6,Ativo,05807787956544,1
+262,04.904.712/8144-29,Hotel Gomes Comercio Ltda,Hotel Gomes,Hotel,Brasília,DF,Centro-Oeste,2025-12-08,6,Ativo,04904712814429,1
+263,24372805129276,Distribuidor Teixeira Comercio Ltda,Distribuidor Teixeira,Distribuidor,Rio de Janeiro,RJ,Sudeste,2025-05-14,6,Inativo,24372805129276,1
+264,02767478366742,Restaurante Nunes Comercio Ltda,Restaurante Nunes,Restaurante,Porto Alegre,RS,Sul,2024-08-27,6,Ativo,02767478366742,1
+265,85694544149673,Distribuidor Barbosa Comercio Ltda,Distribuidor Barbosa,Distribuidor,Recife,PE,Nordeste,2024-08-08,8,Ativo,85694544149673,1
+266,06.181.753/4430-09,Restaurante Almeida Comercio Ltda,Restaurante Almeida,Restaurante,Recife,PE,Nordeste,2024-07-09,4,Ativo,06181753443009,1
+267,26.921.244/7174-65,Restaurante Costa Comercio Ltda,Restaurante Costa,Restaurante,Goiânia,GO,Centro-Oeste,2026-01-10,5,Inativo,26921244717465,1
+268,17396271286391,Adega Gomes Comercio Ltda,Adega Gomes,Adega,Curitiba,PR,Sul,2025-07-26,1,Ativo,17396271286391,1
+269,00642569087766,Hotel Ferreira Comercio Ltda,Hotel Ferreira,Hotel,São Paulo,SP,Sudeste,2026-02-28,5,Inativo,00642569087766,1
+270,85.546.015/8517-43,Hotel Dias Comercio Ltda,Hotel Dias,Hotel,Cuiabá,MT,Centro-Oeste,2025-12-02,1,Inativo,85546015851743,1
+271,17320309376184,Distribuidor Ribeiro Comercio Ltda,Distribuidor Ribeiro,Distribuidor,Brasília,DF,Centro-Oeste,2025-09-11,5,Ativo,17320309376184,1
+272,13878293102707,Distribuidor Barbosa Comercio Ltda,Distribuidor Barbosa,Distribuidor,Porto Alegre,RS,Sul,2025-06-20,5,Ativo,13878293102707,1
+273,29.111.799/3136-56,Restaurante Teixeira Comercio Ltda,Restaurante Teixeira,Restaurante,Curitiba,PR,Sul,2026-01-16,3,Ativo,29111799313656,1
+274,11.426.258/2739-02,Restaurante Gomes Comercio Ltda,Restaurante Gomes,Restaurante,Cuiabá,MT,Centro-Oeste,2025-04-09,5,Ativo,11426258273902,1
+275,94672324876329,Restaurante Gomes Comercio Ltda,Restaurante Gomes,Restaurante,São Paulo,SP,Sudeste,2024-07-31,1,Ativo,94672324876329,1
+276,83.318.195/8837-34,Adega Souza Comercio Ltda,Adega Souza,Adega,Curitiba,PR,Sul,2024-05-05,1,Ativo,83318195883734,1
+277,54364597010822,Distribuidor Barbosa Comercio Ltda,Distribuidor Barbosa,Distribuidor,Rio de Janeiro,RJ,Sudeste,2024-06-25,7,Ativo,54364597010822,1
+278,53153136363179,Hotel Lima Comercio Ltda,Hotel Lima,Hotel,Porto Alegre,RS,Sul,2026-03-25,4,Ativo,53153136363179,1
+279,54.352.090/4217-76,Hotel Lima Comercio Ltda,Hotel Lima,Hotel,Rio de Janeiro,RJ,Sudeste,2026-02-07,1,Ativo,54352090421776,1
+280,68739774063356,Bar Martins Comercio Ltda,Bar Martins,Bar,Fortaleza,CE,Nordeste,2024-07-28,5,Ativo,68739774063356,1
+281,06.867.177/3180-63,Restaurante Vieira Comercio Ltda,Restaurante Vieira,Restaurante,São Paulo,SP,Sudeste,2025-09-29,6,Ativo,06867177318063,1
+282,72625701658046,Hotel Almeida Comercio Ltda,Hotel Almeida,Hotel,Goiânia,GO,Centro-Oeste,2025-08-09,2,Ativo,72625701658046,1
+283,50165790552818,Adega Barbosa Comercio Ltda,Adega Barbosa,Adega,Fortaleza,CE,Nordeste,2025-10-10,5,Ativo,50165790552818,1
+284,55486401557788,Mercado Lima Comercio Ltda,Mercado Lima,Mercado,Cuiabá,MT,Centro-Oeste,2024-12-17,1,Ativo,55486401557788,1
+285,71162411241272,Distribuidor Costa Comercio Ltda,Distribuidor Costa,Distribuidor,Porto Alegre,RS,Sul,2024-11-09,1,Inativo,71162411241272,1
+286,04310385695579,Adega Souza Comercio Ltda,Adega Souza,Adega,Salvador,BA,Nordeste,2025-07-29,5,Inativo,04310385695579,1
+287,75402547292842,Bar Nunes Comercio Ltda,Bar Nunes,Bar,Curitiba,PR,Sul,2024-12-19,5,Ativo,75402547292842,1
+288,45.238.055/2578-28,Mercado Ferreira Comercio Ltda,Mercado Ferreira,Mercado,Porto Alegre,RS,Sul,2025-07-26,6,Ativo,45238055257828,1
+289,85474929751702,Bar Almeida Comercio Ltda,Bar Almeida,Bar,Porto Alegre,RS,Sul,2025-11-11,6,Ativo,85474929751702,1
+290,83430187186375,Restaurante Lima Comercio Ltda,Restaurante Lima,Restaurante,Porto Alegre,RS,Sul,2025-12-19,8,Ativo,83430187186375,1
+291,04554781376742,Adega Santos Comercio Ltda,Adega Santos,Adega,Florianópolis,SC,Sul,2025-05-17,5,Ativo,04554781376742,1
+292,78519610646287,Bar Lima Comercio Ltda,Bar Lima,Bar,Campinas,SP,Sudeste,2025-03-07,4,Ativo,78519610646287,1
+293,87300244714627,Adega Oliveira Comercio Ltda,Adega Oliveira,Adega,São Paulo,SP,Sudeste,2025-09-18,6,Ativo,87300244714627,1
+294,64715890429025,Adega Vieira Comercio Ltda,Adega Vieira,Adega,Goiânia,GO,Centro-Oeste,2025-12-01,3,Ativo,64715890429025,1
+295,81.832.192/8554-45,Restaurante Oliveira Comercio Ltda,Restaurante Oliveira,Restaurante,Porto Alegre,RS,Sul,2025-02-23,5,Ativo,81832192855445,1
+296,13283389888,Hotel Pereira Comercio Ltda,Hotel Pereira,Hotel,Salvador,BA,Nordeste,2024-10-14,1,Ativo,13283389888,0
+297,40.132.234/2321-61,Mercado Pereira Comercio Ltda,Mercado Pereira,Mercado,Salvador,BA,Nordeste,2024-10-24,1,Inativo,40132234232161,1
+298,14.014.011/9393-25,Mercado Barbosa Comercio Ltda,Mercado Barbosa,Mercado,Recife,PE,Nordeste,2025-08-24,8,Ativo,14014011939325,1
+299,91190833428013,Distribuidor Martins Comercio Ltda,Distribuidor Martins,Distribuidor,Recife,PE,Nordeste,2025-09-30,7,Ativo,91190833428013,1
+300,83615171827548,Hotel Souza Comercio Ltda,Hotel Souza,Hotel,Porto Alegre,RS,Sul,2024-12-06,6,Ativo,83615171827548,1
+301,64631752071678,Hotel Martins Comercio Ltda,Hotel Martins,Hotel,Brasília,DF,Centro-Oeste,2025-11-19,5,Ativo,64631752071678,1
+302,53961367499465,Restaurante Ribeiro Comercio Ltda,Restaurante Ribeiro,Restaurante,Rio de Janeiro,RJ,Sudeste,2024-11-20,2,Ativo,53961367499465,1
+303,73.201.017/0269-52,Restaurante Nunes Comercio Ltda,Restaurante Nunes,Restaurante,Campinas,SP,Sudeste,2025-09-14,2,Ativo,73201017026952,1
+304,77.848.588/0061-67,Bar Oliveira Comercio Ltda,Bar Oliveira,Bar,Salvador,BA,Nordeste,2026-03-09,3,Ativo,77848588006167,1
+305,62467197889778,Distribuidor Gomes Comercio Ltda,Distribuidor Gomes,Distribuidor,Curitiba,PR,Sul,2025-09-16,5,Ativo,62467197889778,1
+306,09.025.590/5616-55,Adega Pereira Comercio Ltda,Adega Pereira,Adega,Cuiabá,MT,Centro-Oeste,2024-07-02,6,Ativo,09025590561655,1
+307,52085076986407,Restaurante Oliveira Comercio Ltda,Restaurante Oliveira,Restaurante,Goiânia,GO,Centro-Oeste,2024-08-26,6,Ativo,52085076986407,1
+308,78.529.456/3718-34,Distribuidor Lima Comercio Ltda,Distribuidor Lima,Distribuidor,Campinas,SP,Sudeste,2025-04-10,3,Inativo,78529456371834,1
+309,54198763514846,Mercado Dias Comercio Ltda,Mercado Dias,Mercado,Goiânia,GO,Centro-Oeste,2025-12-28,8,Ativo,54198763514846,1
+310,82.973.748/9690-83,Bar Almeida Comercio Ltda,Bar Almeida,Bar,Recife,PE,Nordeste,2026-02-02,6,Ativo,82973748969083,1
+311,44249363123034,Restaurante Lima Comercio Ltda,Restaurante Lima,Restaurante,Porto Alegre,RS,Sul,2025-06-27,5,Ativo,44249363123034,1
+312,82.070.015/9416-51,Restaurante Nunes Comercio Ltda,Restaurante Nunes,Restaurante,Rio de Janeiro,RJ,Sudeste,2025-02-09,5,Ativo,82070015941651,1
+313,13.915.596/3632-12,Mercado Nunes Comercio Ltda,Mercado Nunes,Mercado,Campinas,SP,Sudeste,2025-09-21,5,Ativo,13915596363212,1
+314,67.342.575/4090-03,Restaurante Pereira Comercio Ltda,Restaurante Pereira,Restaurante,Goiânia,GO,Centro-Oeste,2025-11-10,3,Ativo,67342575409003,1
+315,0644134327560,Bar Teixeira Comercio Ltda,Bar Teixeira,Bar,Recife,PE,Nordeste,2025-06-02,4,Ativo,0644134327560,0
+316,15.698.570/0272-06,Bar Nunes Comercio Ltda,Bar Nunes,Bar,Campinas,SP,Sudeste,2025-10-01,6,Ativo,15698570027206,1
+317,65.772.429/5431-65,Distribuidor Ferreira Comercio Ltda,Distribuidor Ferreira,Distribuidor,Cuiabá,MT,Centro-Oeste,2025-12-30,1,Inativo,65772429543165,1
+318,73420696942,Distribuidor Martins Comercio Ltda,Distribuidor Martins,Distribuidor,Recife,PE,Nordeste,2024-07-31,1,Inativo,73420696942,0
+319,34.476.263/9343-62,Restaurante Martins Comercio Ltda,Restaurante Martins,Restaurante,Salvador,BA,Nordeste,2024-11-25,1,Ativo,34476263934362,1
+320,07.256.366/9411-80,Mercado Teixeira Comercio Ltda,Mercado Teixeira,Mercado,Porto Alegre,RS,Sul,2024-07-27,1,Ativo,07256366941180,1
+321,48964652809242,Mercado Barbosa Comercio Ltda,Mercado Barbosa,Mercado,Cuiabá,MT,Centro-Oeste,2024-05-06,7,Ativo,48964652809242,1
+322,02.745.644/9485-62,Adega Dias Comercio Ltda,Adega Dias,Adega,Rio de Janeiro,RJ,Sudeste,2025-03-17,6,Ativo,02745644948562,1
+323,20.320.742/7617-07,Hotel Barbosa Comercio Ltda,Hotel Barbosa,Hotel,Cuiabá,MT,Centro-Oeste,2024-11-10,5,Inativo,20320742761707,1
+324,42284993908,Adega Costa Comercio Ltda,Adega Costa,Adega,Campinas,SP,Sudeste,2024-11-25,1,Ativo,42284993908,0
+325,91520177749050,Restaurante Santos Comercio Ltda,Restaurante Santos,Restaurante,Brasília,DF,Centro-Oeste,2025-05-18,5,Inativo,91520177749050,1
+326,45.018.961/6423-61,Bar Lima Comercio Ltda,Bar Lima,Bar,Fortaleza,CE,Nordeste,2024-06-19,5,Inativo,45018961642361,1
+327,64925158377674,Restaurante Oliveira Comercio Ltda,Restaurante Oliveira,Restaurante,Rio de Janeiro,RJ,Sudeste,2025-09-15,2,Ativo,64925158377674,1
+328,57.327.881/4761-74,Restaurante Barbosa Comercio Ltda,Restaurante Barbosa,Restaurante,Florianópolis,SC,Sul,2025-10-08,5,Ativo,57327881476174,1
+329,81.866.179/4549-18,Mercado Costa Comercio Ltda,Mercado Costa,Mercado,São Paulo,SP,Sudeste,2024-06-16,5,Ativo,81866179454918,1
+330,97794523219416,Distribuidor Oliveira Comercio Ltda,Distribuidor Oliveira,Distribuidor,Florianópolis,SC,Sul,2025-03-18,5,Ativo,97794523219416,1
+331,99.564.122/0310-30,Distribuidor Vieira Comercio Ltda,Distribuidor Vieira,Distribuidor,Brasília,DF,Centro-Oeste,2025-03-07,5,Inativo,99564122031030,1
+332,27.601.227/7707-93,Restaurante Oliveira Comercio Ltda,Restaurante Oliveira,Restaurante,Belo Horizonte,MG,Sudeste,2025-08-18,1,Ativo,27601227770793,1
+333,99840767899730,Hotel Souza Comercio Ltda,Hotel Souza,Hotel,Goiânia,GO,Centro-Oeste,2025-09-20,5,Ativo,99840767899730,1
+334,5760243757383,Restaurante Vieira Comercio Ltda,Restaurante Vieira,Restaurante,Salvador,BA,Nordeste,2026-01-28,5,Ativo,5760243757383,0
+335,57.293.417/2232-97,Distribuidor Santos Comercio Ltda,Distribuidor Santos,Distribuidor,Goiânia,GO,Centro-Oeste,2025-07-01,5,Ativo,57293417223297,1
+336,22.801.561/9318-37,Adega Nunes Comercio Ltda,Adega Nunes,Adega,São Paulo,SP,Sudeste,2025-05-01,7,Ativo,22801561931837,1
+337,77119918081,Distribuidor Dias Comercio Ltda,Distribuidor Dias,Distribuidor,Rio de Janeiro,RJ,Sudeste,2024-06-21,6,Inativo,77119918081,0
+338,21.376.037/5482-14,Distribuidor Ribeiro Comercio Ltda,Distribuidor Ribeiro,Distribuidor,Rio de Janeiro,RJ,Sudeste,2025-04-08,2,Inativo,21376037548214,1
+339,66.785.072/0811-55,Bar Ferreira Comercio Ltda,Bar Ferreira,Bar,Florianópolis,SC,Sul,2025-07-14,1,Inativo,66785072081155,1
+340,84.668.455/0489-26,Mercado Barbosa Comercio Ltda,Mercado Barbosa,Mercado,Rio de Janeiro,RJ,Sudeste,2026-02-06,6,Ativo,84668455048926,1
+341,41.085.628/8431-88,Distribuidor Santos Comercio Ltda,Distribuidor Santos,Distribuidor,Cuiabá,MT,Centro-Oeste,2024-11-19,1,Ativo,41085628843188,1
+342,81054851017490,Bar Oliveira Comercio Ltda,Bar Oliveira,Bar,Curitiba,PR,Sul,2025-07-07,5,Inativo,81054851017490,1
+343,44.926.831/5893-57,Distribuidor Martins Comercio Ltda,Distribuidor Martins,Distribuidor,Brasília,DF,Centro-Oeste,2025-04-24,8,Inativo,44926831589357,1
+344,58698864976776,Bar Teixeira Comercio Ltda,Bar Teixeira,Bar,Salvador,BA,Nordeste,2024-07-19,5,Ativo,58698864976776,1
+345,70285196115940,Restaurante Lima Comercio Ltda,Restaurante Lima,Restaurante,Recife,PE,Nordeste,2025-08-10,5,Ativo,70285196115940,1
+346,44.327.018/5106-79,Bar Souza Comercio Ltda,Bar Souza,Bar,Rio de Janeiro,RJ,Sudeste,2024-06-19,6,Ativo,44327018510679,1
+347,72519966365807,Bar Teixeira Comercio Ltda,Bar Teixeira,Bar,Rio de Janeiro,RJ,Sudeste,2025-08-04,5,Ativo,72519966365807,1
+348,81398909837801,Adega Dias Comercio Ltda,Adega Dias,Adega,Goiânia,GO,Centro-Oeste,2026-02-19,5,Ativo,81398909837801,1
+349,95.690.705/6260-85,Hotel Costa Comercio Ltda,Hotel Costa,Hotel,Fortaleza,CE,Nordeste,2025-10-29,8,Ativo,95690705626085,1
+350,6209520046152,Restaurante Ferreira Comercio Ltda,Restaurante Ferreira,Restaurante,Cuiabá,MT,Centro-Oeste,2025-03-11,5,Ativo,6209520046152,0
+351,86140578617,Bar Vieira Comercio Ltda,Bar Vieira,Bar,Fortaleza,CE,Nordeste,2025-10-03,8,Ativo,86140578617,0
+352,67.183.258/2386-87,Bar Oliveira Comercio Ltda,Bar Oliveira,Bar,Cuiabá,MT,Centro-Oeste,2025-12-03,8,Ativo,67183258238687,1
+353,46.539.840/2891-41,Hotel Nunes Comercio Ltda,Hotel Nunes,Hotel,São Paulo,SP,Sudeste,2026-01-03,2,Ativo,46539840289141,1
+354,54743553795020,Mercado Pereira Comercio Ltda,Mercado Pereira,Mercado,Fortaleza,CE,Nordeste,2026-03-30,1,Ativo,54743553795020,1
+355,18.071.569/5620-17,Hotel Costa Comercio Ltda,Hotel Costa,Hotel,Salvador,BA,Nordeste,2026-02-24,1,Ativo,18071569562017,1
+356,94.337.504/7930-36,Adega Lima Comercio Ltda,Adega Lima,Adega,Goiânia,GO,Centro-Oeste,2024-08-01,1,Ativo,94337504793036,1
+357,92124938430894,Distribuidor Gomes Comercio Ltda,Distribuidor Gomes,Distribuidor,Brasília,DF,Centro-Oeste,2024-07-06,1,Ativo,92124938430894,1
+358,18.775.803/0468-75,Hotel Souza Comercio Ltda,Hotel Souza,Hotel,Porto Alegre,RS,Sul,2025-02-05,6,Ativo,18775803046875,1
+359,32.541.107/6095-43,Hotel Costa Comercio Ltda,Hotel Costa,Hotel,Goiânia,GO,Centro-Oeste,2025-01-11,1,Ativo,32541107609543,1
+360,79110065120704,Mercado Teixeira Comercio Ltda,Mercado Teixeira,Mercado,Campinas,SP,Sudeste,2024-08-06,4,Inativo,79110065120704,1
+361,99.076.769/9150-78,Restaurante Souza Comercio Ltda,Restaurante Souza,Restaurante,Florianópolis,SC,Sul,2024-12-25,7,Ativo,99076769915078,1
+362,84567972320024,Mercado Ferreira Comercio Ltda,Mercado Ferreira,Mercado,Belo Horizonte,MG,Sudeste,2026-02-12,1,Ativo,84567972320024,1
+363,95.450.892/0388-06,Bar Vieira Comercio Ltda,Bar Vieira,Bar,Rio de Janeiro,RJ,Sudeste,2025-03-13,7,Ativo,95450892038806,1
+364,59959465217073,Distribuidor Teixeira Comercio Ltda,Distribuidor Teixeira,Distribuidor,Salvador,BA,Nordeste,2026-01-05,3,Inativo,59959465217073,1
+365,62050150812473,Distribuidor Santos Comercio Ltda,Distribuidor Santos,Distribuidor,Porto Alegre,RS,Sul,2024-11-27,1,Ativo,62050150812473,1
+366,83.230.241/0261-53,Adega Gomes Comercio Ltda,Adega Gomes,Adega,Belo Horizonte,MG,Sudeste,2025-04-13,6,Inativo,83230241026153,1
+367,22.338.655/9630-99,Hotel Costa Comercio Ltda,Hotel Costa,Hotel,Fortaleza,CE,Nordeste,2024-08-30,5,Ativo,22338655963099,1
+368,17912868578725,Mercado Vieira Comercio Ltda,Mercado Vieira,Mercado,Rio de Janeiro,RJ,Sudeste,2024-12-01,8,Ativo,17912868578725,1
+369,33.736.346/6925-48,Mercado Barbosa Comercio Ltda,Mercado Barbosa,Mercado,Brasília,DF,Centro-Oeste,2024-11-29,6,Ativo,33736346692548,1
+370,77665754602734,Mercado Pereira Comercio Ltda,Mercado Pereira,Mercado,Recife,PE,Nordeste,2025-07-11,7,Ativo,77665754602734,1
+371,11508353544439,Adega Martins Comercio Ltda,Adega Martins,Adega,Cuiabá,MT,Centro-Oeste,2024-08-09,3,Ativo,11508353544439,1
+372,07826333738987,Hotel Santos Comercio Ltda,Hotel Santos,Hotel,Cuiabá,MT,Centro-Oeste,2025-12-15,2,Ativo,07826333738987,1
+373,78.052.924/0755-36,Hotel Lima Comercio Ltda,Hotel Lima,Hotel,Goiânia,GO,Centro-Oeste,2025-07-24,6,Ativo,78052924075536,1
+374,59.999.663/6186-37,Restaurante Ferreira Comercio Ltda,Restaurante Ferreira,Restaurante,Fortaleza,CE,Nordeste,2024-10-05,7,Ativo,59999663618637,1
+375,97.023.164/3348-17,Bar Barbosa Comercio Ltda,Bar Barbosa,Bar,Recife,PE,Nordeste,2026-04-06,8,Ativo,97023164334817,1
+376,16323467299493,Bar Souza Comercio Ltda,Bar Souza,Bar,Campinas,SP,Sudeste,2025-09-02,5,Ativo,16323467299493,1
+377,59777901475469,Mercado Martins Comercio Ltda,Mercado Martins,Mercado,Florianópolis,SC,Sul,2025-10-21,5,Ativo,59777901475469,1
+378,91.603.248/4137-68,Distribuidor Gomes Comercio Ltda,Distribuidor Gomes,Distribuidor,Florianópolis,SC,Sul,2026-04-16,6,Ativo,91603248413768,1
+379,07017656360041,Adega Lima Comercio Ltda,Adega Lima,Adega,Rio de Janeiro,RJ,Sudeste,2025-10-01,4,Ativo,07017656360041,1
+380,74220912418621,Bar Teixeira Comercio Ltda,Bar Teixeira,Bar,Brasília,DF,Centro-Oeste,2024-09-21,8,Ativo,74220912418621,1
+381,08164709006,Mercado Lima Comercio Ltda,Mercado Lima,Mercado,Brasília,DF,Centro-Oeste,2025-07-27,7,Ativo,08164709006,0
+382,22068155839,Restaurante Martins Comercio Ltda,Restaurante Martins,Restaurante,Brasília,DF,Centro-Oeste,2024-08-07,5,Ativo,22068155839,0
+383,31495013649718,Hotel Lima Comercio Ltda,Hotel Lima,Hotel,São Paulo,SP,Sudeste,2025-08-13,6,Ativo,31495013649718,1
+384,25257150997683,Distribuidor Santos Comercio Ltda,Distribuidor Santos,Distribuidor,Brasília,DF,Centro-Oeste,2026-03-26,6,Ativo,25257150997683,1
+385,9102574326303,Distribuidor Souza Comercio Ltda,Distribuidor Souza,Distribuidor,Belo Horizonte,MG,Sudeste,2025-01-05,1,Inativo,9102574326303,0
+386,35.533.803/3968-52,Hotel Oliveira Comercio Ltda,Hotel Oliveira,Hotel,Recife,PE,Nordeste,2024-05-25,8,Ativo,35533803396852,1
+387,29.833.816/7423-36,Bar Ferreira Comercio Ltda,Bar Ferreira,Bar,Rio de Janeiro,RJ,Sudeste,2024-08-02,5,Ativo,29833816742336,1
+388,6627768962706,Hotel Costa Comercio Ltda,Hotel Costa,Hotel,Cuiabá,MT,Centro-Oeste,2025-05-04,7,Ativo,6627768962706,0
+389,97.152.732/3008-57,Adega Santos Comercio Ltda,Adega Santos,Adega,Salvador,BA,Nordeste,2025-11-27,4,Ativo,97152732300857,1
+390,16923645875066,Restaurante Souza Comercio Ltda,Restaurante Souza,Restaurante,Fortaleza,CE,Nordeste,2024-06-09,8,Ativo,16923645875066,1
+391,97243992011,Distribuidor Ferreira Comercio Ltda,Distribuidor Ferreira,Distribuidor,Goiânia,GO,Centro-Oeste,2025-01-23,5,Ativo,97243992011,0
+392,46.119.524/3640-27,Mercado Santos Comercio Ltda,Mercado Santos,Mercado,Curitiba,PR,Sul,2025-12-22,1,Ativo,46119524364027,1
+393,23.728.179/3230-23,Bar Ribeiro Comercio Ltda,Bar Ribeiro,Bar,Rio de Janeiro,RJ,Sudeste,2024-11-07,8,Ativo,23728179323023,1
+394,61415093771004,Restaurante Oliveira Comercio Ltda,Restaurante Oliveira,Restaurante,Rio de Janeiro,RJ,Sudeste,2024-07-27,1,Ativo,61415093771004,1
+395,7596555535669,Hotel Nunes Comercio Ltda,Hotel Nunes,Hotel,São Paulo,SP,Sudeste,2025-09-10,4,Inativo,7596555535669,0
+396,43579786305050,Restaurante Dias Comercio Ltda,Restaurante Dias,Restaurante,Rio de Janeiro,RJ,Sudeste,2025-10-26,8,Ativo,43579786305050,1
+397,16493289802714,Adega Souza Comercio Ltda,Adega Souza,Adega,Campinas,SP,Sudeste,2025-08-31,8,Inativo,16493289802714,1
+398,32116025643471,Distribuidor Martins Comercio Ltda,Distribuidor Martins,Distribuidor,Salvador,BA,Nordeste,2025-01-05,5,Ativo,32116025643471,1
+399,56686334141115,Mercado Costa Comercio Ltda,Mercado Costa,Mercado,Belo Horizonte,MG,Sudeste,2026-02-19,5,Inativo,56686334141115,1
+400,09.836.655/2899-31,Mercado Almeida Comercio Ltda,Mercado Almeida,Mercado,Florianópolis,SC,Sul,2025-03-15,5,Inativo,09836655289931,1

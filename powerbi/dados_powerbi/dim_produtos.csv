@@ -1,0 +1,121 @@
+﻿id_produto,sku,nome,categoria,pais_origem,fornecedor,custo_unit,preco_tabela
+1,TOR-ESP-0001,Champagne Edição Limitada 750Ml,Espumante,Itália,Destilaria do Norte,199.64,314.23
+2,TOR-VIN-0002,Tannat Reserva 750Ml,Vinho Tinto,Portugal,Casa Toscana,111.29,255.05
+3,TOR-DES-0003,Rum Reserva Premium 750Ml,Destilado,Inglaterra,Bodega Andina,167.5,343.13
+4,TOR-ROS-0004,Rosé Provence Gran Reserva 750Ml,Rosé,França,Highland Spirits,274.12,615.2
+5,TOR-VIN-0005,Syrah Clássico 750Ml,Vinho Tinto,Chile,Destilaria do Norte,276.75,572.4
+6,TOR-VIN-0006,Chardonnay Clássico 750Ml,Vinho Branco,Portugal,Destilaria do Norte,119.9,242.94
+7,TOR-ESP-0007,Champagne Edição Limitada 750Ml,Espumante,Brasil,Vinícola Douro,177.41,299.93
+8,TOR-DES-0008,Rum Reserva Selección 750Ml,Destilado,Escócia,Destilaria do Norte,57.53,120.2
+9,TOR-VIN-0009,Syrah Selección 750Ml,Vinho Tinto,Brasil,Vinícola Douro,109.83,220.37
+10,TOR-ESP-0010,Champagne Edição Limitada 750Ml,Espumante,França,Vinícola Douro,288.96,470.51
+11,TOR-VIN-0011,Merlot Gran Reserva 750Ml,Vinho Tinto,Brasil,Maison Bordeaux,276.55,424.96
+12,TOR-ESP-0012,Prosecco Gran Reserva 750Ml,Espumante,Brasil,Bodega Andina,47.01,107.09
+13,TOR-VIN-0013,Tannat Gran Reserva 750Ml,Vinho Tinto,Brasil,Highland Spirits,120.22,218.65
+14,TOR-ESP-0014,Prosecco Clássico 750Ml,Espumante,Brasil,Highland Spirits,53.88,96.29
+15,TOR-DES-0015,Gin London Dry Edição Limitada 750Ml,Destilado,México,Highland Spirits,252.31,578.42
+16,TOR-VIN-0016,Syrah Clássico 750Ml,Vinho Tinto,Itália,Highland Spirits,279.2,559.17
+17,TOR-ESP-0017,Moscatel Premium 750Ml,Espumante,Brasil,Highland Spirits,54.24,82.46
+18,TOR-DES-0018,Gin London Dry Premium 750Ml,Destilado,Escócia,Casa Toscana,195.23,446.93
+19,TOR-VIN-0019,Syrah Edição Limitada 750Ml,Vinho Tinto,Uruguai,Highland Spirits,72.69,135.32
+20,TOR-ESP-0020,Moscatel Selección 750Ml,Espumante,Itália,Vinícola Douro,48.03,72.24
+21,TOR-ESP-0021,Brut Selección 750Ml,Espumante,Espanha,Maison Bordeaux,185.93,354.37
+22,TOR-VIN-0022,Tannat Edição Limitada 750Ml,Vinho Tinto,Uruguai,Bodega Andina,180.77,387.93
+23,TOR-VIN-0023,Chardonnay Reserva 750Ml,Vinho Branco,França,Cava Ibérica,278.33,568.05
+24,TOR-ESP-0024,Moscatel Edição Limitada 750Ml,Espumante,Brasil,Vinícola Douro,29.82,57.82
+25,TOR-VIN-0025,Tannat Reserva 750Ml,Vinho Tinto,Portugal,Cava Ibérica,275.14,407.14
+26,TOR-ROS-0026,Rosé Malbec Reserva 750Ml,Rosé,França,Vinícola Douro,145.76,328.46
+27,TOR-ROS-0027,Rosé Provence Selección 750Ml,Rosé,Argentina,Maison Bordeaux,217.07,396.84
+28,TOR-ROS-0028,Rosé Malbec Reserva 750Ml,Rosé,França,Vinícola Douro,225.75,454.49
+29,TOR-VIN-0029,Cabernet Sauvignon Gran Reserva 750Ml,Vinho Tinto,Chile,Cava Ibérica,108.51,234.14
+30,TOR-DES-0030,Gin London Dry Premium 750Ml,Destilado,França,Bodega Andina,101.77,210.64
+31,TOR-DES-0031,Vodka Premium Premium 750Ml,Destilado,França,Maison Bordeaux,133.3,295.67
+32,TOR-VIN-0032,Merlot Selección 750Ml,Vinho Tinto,Brasil,Vinícola Douro,146.45,298.81
+33,TOR-VIN-0033,Pinot Noir Edição Limitada 750Ml,Vinho Tinto,Brasil,Vinícola Douro,99.36,197.54
+34,TOR-ROS-0034,Rosé Provence Premium 750Ml,Rosé,Argentina,Maison Bordeaux,266.11,457.42
+35,TOR-VIN-0035,Tannat Reserva 750Ml,Vinho Tinto,Chile,Highland Spirits,41.41,64.43
+36,TOR-DES-0036,Rum Reserva Clássico 750Ml,Destilado,Escócia,Destilaria do Norte,117.47,179.22
+37,TOR-ROS-0037,Rosé Provence Gran Reserva 750Ml,Rosé,França,Maison Bordeaux,100.64,154.31
+38,TOR-VIN-0038,Syrah Clássico 750Ml,Vinho Tinto,Argentina,Cava Ibérica,71.07,147.05
+39,TOR-ESP-0039,Brut Selección 750Ml,Espumante,França,Casa Toscana,229.54,501.68
+40,TOR-DES-0040,Whisky 12 Anos Premium 750Ml,Destilado,Escócia,Vinícola Douro,69.57,156.85
+41,TOR-ROS-0041,Rosé Malbec Edição Limitada 750Ml,Rosé,Argentina,Cava Ibérica,196.88,328.83
+42,TOR-VIN-0042,Sauvignon Blanc Reserva 750Ml,Vinho Branco,França,Highland Spirits,132.4,274.74
+43,TOR-ROS-0043,Rosé Provence Clássico 750Ml,Rosé,Argentina,Destilaria do Norte,231.45,371.63
+44,TOR-ESP-0044,Moscatel Edição Limitada 750Ml,Espumante,França,Destilaria do Norte,305.69,578.52
+45,TOR-VIN-0045,Riesling Clássico 750Ml,Vinho Branco,Chile,Destilaria do Norte,304.13,546.08
+46,TOR-VIN-0046,Pinot Noir Reserva 750Ml,Vinho Tinto,Argentina,Vinícola Douro,41.16,68.08
+47,TOR-DES-0047,Whisky 12 Anos Premium 750Ml,Destilado,Escócia,Destilaria do Norte,242.51,465.87
+48,TOR-VIN-0048,Carménère Premium 750Ml,Vinho Tinto,Brasil,Maison Bordeaux,171.62,355.46
+49,TOR-DES-0049,Cognac Vs Edição Limitada 750Ml,Destilado,Escócia,Bodega Andina,140.45,277.23
+50,TOR-ESP-0050,Moscatel Selección 750Ml,Espumante,Itália,Highland Spirits,318.26,640.34
+51,TOR-DES-0051,Whisky 12 Anos Selección 750Ml,Destilado,México,Vinícola Douro,309.32,625.86
+52,TOR-VIN-0052,Chardonnay Reserva 750Ml,Vinho Branco,Itália,Maison Bordeaux,271.5,512.22
+53,TOR-ESP-0053,Champagne Edição Limitada 750Ml,Espumante,Itália,Vinícola Douro,130.73,202.14
+54,TOR-DES-0054,Whisky 12 Anos Gran Reserva 750Ml,Destilado,França,Bodega Andina,108.35,184.14
+55,TOR-DES-0055,Rum Reserva Edição Limitada 750Ml,Destilado,Inglaterra,Cava Ibérica,296.76,664.67
+56,TOR-VIN-0056,Carménère Reserva 750Ml,Vinho Tinto,Uruguai,Cava Ibérica,274.2,410.99
+57,TOR-ESP-0057,Moscatel Edição Limitada 750Ml,Espumante,França,Vinícola Douro,124.88,181.62
+58,TOR-ESP-0058,Moscatel Reserva 750Ml,Espumante,Brasil,Cava Ibérica,48.6,90.8
+59,TOR-DES-0059,Gin London Dry Gran Reserva 750Ml,Destilado,México,Destilaria do Norte,55.4,103.28
+60,TOR-ROS-0060,Rosé Provence Premium 750Ml,Rosé,Argentina,Vinícola Douro,137.4,234.18
+61,TOR-DES-0061,Vodka Premium Premium 750Ml,Destilado,Escócia,Vinícola Douro,316.79,636.06
+62,TOR-VIN-0062,Riesling Edição Limitada 750Ml,Vinho Branco,Portugal,Vinícola Douro,19.75,43.47
+63,TOR-VIN-0063,Cabernet Sauvignon Edição Limitada 750Ml,Vinho Tinto,Portugal,Casa Toscana,30.16,53.85
+64,TOR-VIN-0064,Cabernet Sauvignon Edição Limitada 750Ml,Vinho Tinto,Brasil,Casa Toscana,78.1,145.06
+65,TOR-VIN-0065,Carménère Edição Limitada 750Ml,Vinho Tinto,Itália,Vinícola Douro,184.14,392.19
+66,TOR-ROS-0066,Rosé Malbec Reserva 750Ml,Rosé,Argentina,Vinícola Douro,57.69,130.61
+67,TOR-VIN-0067,Riesling Edição Limitada 750Ml,Vinho Branco,Chile,Destilaria do Norte,249.75,412.34
+68,TOR-ROS-0068,Rosé Malbec Premium 750Ml,Rosé,França,Bodega Andina,149.17,253.0
+69,TOR-ESP-0069,Prosecco Clássico 750Ml,Espumante,Itália,Destilaria do Norte,238.23,383.27
+70,TOR-VIN-0070,Syrah Premium 750Ml,Vinho Tinto,Portugal,Vinícola Douro,318.27,528.41
+71,TOR-ESP-0071,Brut Edição Limitada 750Ml,Espumante,Itália,Highland Spirits,74.98,163.2
+72,TOR-VIN-0072,Sauvignon Blanc Gran Reserva 750Ml,Vinho Branco,Chile,Vinícola Douro,57.95,85.92
+73,TOR-ESP-0073,Brut Premium 750Ml,Espumante,Itália,Cava Ibérica,45.46,67.89
+74,TOR-ROS-0074,Rosé Provence Selección 750Ml,Rosé,França,Maison Bordeaux,119.53,222.0
+75,TOR-VIN-0075,Merlot Clássico 750Ml,Vinho Tinto,Argentina,Highland Spirits,99.31,167.68
+76,TOR-ESP-0076,Prosecco Reserva 750Ml,Espumante,França,Bodega Andina,288.32,462.61
+77,TOR-ROS-0077,Rosé Provence Reserva 750Ml,Rosé,Argentina,Maison Bordeaux,160.56,356.8
+78,TOR-VIN-0078,Riesling Reserva 750Ml,Vinho Branco,Portugal,Highland Spirits,127.8,218.37
+79,TOR-VIN-0079,Pinot Noir Clássico 750Ml,Vinho Tinto,Uruguai,Highland Spirits,250.68,391.25
+80,TOR-ROS-0080,Rosé Malbec Premium 750Ml,Rosé,França,Bodega Andina,214.37,349.11
+81,TOR-VIN-0081,Cabernet Sauvignon Selección 750Ml,Vinho Tinto,Brasil,Highland Spirits,242.26,376.06
+82,TOR-VIN-0082,Sauvignon Blanc Selección 750Ml,Vinho Branco,Portugal,Cava Ibérica,297.5,450.31
+83,TOR-ROS-0083,Rosé Malbec Edição Limitada 750Ml,Rosé,Argentina,Vinícola Douro,316.87,513.87
+84,TOR-VIN-0084,Cabernet Sauvignon Selección 750Ml,Vinho Tinto,Chile,Casa Toscana,144.3,296.52
+85,TOR-ROS-0085,Rosé Malbec Premium 750Ml,Rosé,França,Cava Ibérica,293.08,441.83
+86,TOR-DES-0086,Whisky 12 Anos Gran Reserva 750Ml,Destilado,Inglaterra,Casa Toscana,198.94,406.28
+87,TOR-VIN-0087,Tannat Edição Limitada 750Ml,Vinho Tinto,Argentina,Destilaria do Norte,257.91,526.07
+88,TOR-ESP-0088,Champagne Premium 750Ml,Espumante,Brasil,Cava Ibérica,67.99,141.97
+89,TOR-ESP-0089,Champagne Selección 750Ml,Espumante,França,Vinícola Douro,80.49,116.96
+90,TOR-DES-0090,Cognac Vs Premium 750Ml,Destilado,Escócia,Cava Ibérica,283.5,601.6
+91,TOR-DES-0091,Vodka Premium Clássico 750Ml,Destilado,França,Cava Ibérica,275.45,468.79
+92,TOR-VIN-0092,Cabernet Sauvignon Reserva 750Ml,Vinho Tinto,Chile,Highland Spirits,31.77,52.5
+93,TOR-VIN-0093,Riesling Edição Limitada 750Ml,Vinho Branco,França,Vinícola Douro,99.67,211.5
+94,TOR-VIN-0094,Chardonnay Clássico 750Ml,Vinho Branco,Chile,Casa Toscana,213.89,425.17
+95,TOR-VIN-0095,Pinot Noir Selección 750Ml,Vinho Tinto,Uruguai,Casa Toscana,97.74,152.82
+96,TOR-ROS-0096,Rosé Provence Clássico 750Ml,Rosé,França,Vinícola Douro,266.83,436.64
+97,TOR-ROS-0097,Rosé Provence Edição Limitada 750Ml,Rosé,França,Casa Toscana,236.23,480.7
+98,TOR-DES-0098,Tequila Reposado Clássico 750Ml,Destilado,Inglaterra,Vinícola Douro,264.69,433.44
+99,TOR-DES-0099,Cognac Vs Edição Limitada 750Ml,Destilado,México,Maison Bordeaux,65.0,107.05
+100,TOR-ROS-0100,Rosé Provence Gran Reserva 750Ml,Rosé,Argentina,Destilaria do Norte,46.29,74.26
+101,TOR-VIN-0101,Sauvignon Blanc Clássico 750Ml,Vinho Branco,Portugal,Bodega Andina,302.89,485.64
+102,TOR-ROS-0102,Rosé Provence Gran Reserva 750Ml,Rosé,França,Bodega Andina,264.88,538.84
+103,TOR-VIN-0103,Chardonnay Premium 750Ml,Vinho Branco,Portugal,Bodega Andina,92.07,204.65
+104,TOR-DES-0104,Gin London Dry Reserva 750Ml,Destilado,Escócia,Bodega Andina,200.19,354.58
+105,TOR-VIN-0105,Syrah Reserva 750Ml,Vinho Tinto,Brasil,Casa Toscana,300.27,469.13
+106,TOR-VIN-0106,Chardonnay Edição Limitada 750Ml,Vinho Branco,Chile,Destilaria do Norte,307.2,473.21
+107,TOR-ROS-0107,Rosé Provence Premium 750Ml,Rosé,França,Destilaria do Norte,60.05,125.85
+108,TOR-VIN-0108,Riesling Selección 750Ml,Vinho Branco,Itália,Highland Spirits,162.63,269.52
+109,TOR-ROS-0109,Rosé Provence Clássico 750Ml,Rosé,França,Bodega Andina,267.13,410.68
+110,TOR-DES-0110,Rum Reserva Gran Reserva 750Ml,Destilado,Inglaterra,Maison Bordeaux,18.37,30.14
+111,TOR-ESP-0111,Prosecco Edição Limitada 750Ml,Espumante,França,Maison Bordeaux,215.92,354.54
+112,TOR-VIN-0112,Carménère Clássico 750Ml,Vinho Tinto,Chile,Casa Toscana,317.21,520.49
+113,TOR-VIN-0113,Tannat Reserva 750Ml,Vinho Tinto,Portugal,Bodega Andina,53.74,120.1
+114,TOR-DES-0114,Gin London Dry Gran Reserva 750Ml,Destilado,Inglaterra,Highland Spirits,147.45,255.77
+115,TOR-ESP-0115,Prosecco Reserva 750Ml,Espumante,França,Casa Toscana,206.68,350.11
+116,TOR-ESP-0116,Moscatel Reserva 750Ml,Espumante,França,Destilaria do Norte,262.84,540.03
+117,TOR-VIN-0117,Syrah Gran Reserva 750Ml,Vinho Tinto,Chile,Maison Bordeaux,252.89,398.2
+118,TOR-ESP-0118,Champagne Edição Limitada 750Ml,Espumante,Brasil,Casa Toscana,52.18,94.62
+119,TOR-VIN-0119,Chardonnay Premium 750Ml,Vinho Branco,Itália,Casa Toscana,318.42,510.93
+120,TOR-ROS-0120,Rosé Malbec Selección 750Ml,Rosé,Argentina,Destilaria do Norte,163.35,371.94
