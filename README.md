@@ -1,3 +1,21 @@
+# Toronto LTDA — B2B Sales & Business Intelligence
+
+**English overview | Portfolio simulation with synthetic data**
+
+An end-to-end analytics project for a fictional B2B distributor. It connects reproducible data generation, Python ETL, a relational SQLite database, SQL analytics and interactive business intelligence reporting.
+
+- **Business questions:** revenue, gross margin, customer retention, credit risk, sales targets, inventory turnover and funnel conversion.
+- **Technical workflow:** raw CSV generation → data cleaning and validation → SQLite → HTML/Chart.js dashboard, Excel and Power BI.
+- **Quality assurance:** independent audit scripts and reconciliation of dashboard figures with SQL results.
+- **Tools:** Python, pandas, SQLite, SQL, Chart.js, Power BI and DAX.
+- **Data:** fictional; the numerical results illustrate the simulated business, not actual commercial performance.
+
+[Interactive dashboard](https://gabrielamichelotto-byte.github.io/toronto-ltda/) · [ETL source](etl_pipeline.py) · [SQL queries](queries.sql) · [Power BI report](powerbi/Toronto_LTDA_Relatorio_BI.pdf)
+
+The original Portuguese technical documentation and reproduction instructions are preserved below.
+
+---
+
 # Toronto LTDA — Portfolio de Dados
 
 > Pipeline completo de dados — geração, ETL, SQL analytics e dashboard interativo —
